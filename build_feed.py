@@ -70,7 +70,7 @@ def page_html(e, notes):
 <style>:root{{color-scheme:light dark}}body{{margin:0 auto;max-width:720px;padding:24px 18px;font:17px/1.6 Georgia,serif}}
 h1{{font:700 30px/1.15 system-ui,sans-serif}}h2{{font:700 20px system-ui,sans-serif;margin-top:2em}}
 .t{{font:13px system-ui,sans-serif;opacity:.6}}audio{{width:100%}}img{{width:120px;border-radius:12px}}</style></head><body>
-<img src="../cover.png" alt=""><h1>{html.escape(e['title'])}</h1>
+<p><a href="{show.get('link', '../')}"><img src="../cover.jpg" alt="{html.escape(show['title'])}"></a></p><h1>{html.escape(e['title'])}</h1>
 <audio controls preload="none" src="{html.escape(e['file'])}"></audio>
 {notes}<h2>Answers</h2><ol>{answers}</ol><h2>Transcript</h2>{''.join(lines)}</p></body></html>"""
 
@@ -101,12 +101,12 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>{escape(show['title'])}</title>
-    <link>{SITE}/</link>
+    <link>{show.get("link", SITE + "/")}</link>
     <language>en-us</language>
     <description>{escape(show['description'] + ' ' + show['disclosure'])}</description>
     <copyright>{escape(show['copyright'])}</copyright>
     <itunes:author>{escape(show['author'])}</itunes:author>
-    <itunes:image href="{SITE}/cover.png"/>
+    <itunes:image href="{SITE}/cover.jpg"/>
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>{show.get('type', 'episodic')}</itunes:type>{flags}
