@@ -166,5 +166,93 @@
    ]
   ],
   "seconds": 1772.8
+ },
+ {
+  "id": "50can-e03",
+  "series": "50CAN",
+  "number": 3,
+  "type": "full",
+  "name": "A Candidate You Like Versus a Candidate Who Can Deliver",
+  "published": "2026-12-13T01:00:00-05:00",
+  "summary": "Inspiration isn't a strategy. Theo and Jules walk through the book's system for choosing candidates: a questionnaire, an interview and outside corroboration on your issue; six electability questions; candidate research; how to read a poll; and how to recruit and train candidates yourself. Covers chapters 10-14 (printed pp. 46-63).",
+  "learn": [
+   "Use the three-step check of a candidate's position: questionnaire, interview, corroboration",
+   "Run a candidate through the book's six electability questions",
+   "Decide when a poll is worth buying and what to read in it",
+   "Recruit a candidate without overpromising",
+   "Spot the legal questions that come with recruiting and candidate training"
+  ],
+  "takeaways": [
+   "Use a precise system, not your heart: questionnaire, interview, corroborate.",
+   "Test electability with the six questions, then compare against the actual opponent.",
+   "Research comes before polling; a poll is a snapshot, not a prediction.",
+   "Skip the poll if it would cost about as much as your whole spend on the race.",
+   "If you recruit, start early, work through local relationships, and promise only what you can deliver; train candidates to build a bench."
+  ],
+  "questions": [
+   [
+    "What are the book's three steps for finding out where a candidate stands on your issue?",
+    "Send a questionnaire, interview the candidate, and corroborate their views through outside sources (p. 46)."
+   ],
+   [
+    "In a poll, what might it mean if an incumbent is well below 50 percent, even with a big lead?",
+    "A majority of voters may be ready for someone new, and the challenger could gain ground quickly (p. 59)."
+   ],
+   [
+    "What legal question should you answer before recruiting a candidate if you want to do independent expenditures later?",
+    "Whether your election authority would restrict independent expenditures for a candidate you helped recruit (p. 61)."
+   ]
+  ],
+  "links": [
+   [
+    "Maine Ethics Commission (campaign finance questions)",
+    "https://www.maine.gov/ethics/"
+   ]
+  ],
+  "file": "50CAN_E03_A_Candidate_You_Like_Versus_One_Who_Can_Deliver.mp3",
+  "bytes": 19948701,
+  "chapters": [
+   [
+    0,
+    "Intro and cold open: the bracket problem"
+   ],
+   [
+    78,
+    "About this episode"
+   ],
+   [
+    126,
+    "Chapter 10: questionnaire, interview, corroborate"
+   ],
+   [
+    545,
+    "Chapter 11: six electability questions"
+   ],
+   [
+    762,
+    "Chapter 12: candidate research"
+   ],
+   [
+    891,
+    "Chapter 13: reading election polls"
+   ],
+   [
+    1079,
+    "Chapter 14: recruiting and training candidates"
+   ],
+   [
+    1297,
+    "Pressure test"
+   ],
+   [
+    1443,
+    "Worked example (hypothetical): two primary candidates"
+   ],
+   [
+    1538,
+    "Recall questions and takeaways"
+   ]
+  ],
+  "seconds": 1662.275918
  }
 ]
