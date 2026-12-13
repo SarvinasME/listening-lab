@@ -34,8 +34,8 @@ def plain_credit(e):
     """Plain-text source credit that leads the description in apps that don't render HTML."""
     out = []
     for src in series[e["series"]]["sources"]:
-        out.append(f"Source: {src['title']} by {src['author']}, {src['publisher']} ({src['year']}). "
-                   f"{src['website']} | Read it: {src['content']} | Contact: {src['contact']}.")
+        out.append(f"Source: {src['title']} by {src['author']} ({src['publisher']}, {src['year']}). "
+                   f"Free PDF: {src['content']} · Publisher website: {src['website']} · Contact the publisher: {src['contact']}")
     return " ".join(out)
 
 
@@ -43,14 +43,12 @@ def notes_html(e, page):
     """Show notes as simple HTML that podcast apps display (p, ul, li, a)."""
     h = html.escape
     sr = series[e["series"]]
-    parts = []  # source owner first: name, website, direct content link, contact
+    parts = []  # source owner first, in Allen's layout: heading, citation, four links
     for src in sr["sources"]:
-        parts += [f"<p><b>Source:</b> <i>{h(src['title'])}</i> by {h(src['author'])}, "
-                  f'<a href="{h(src["website"])}">{h(src["publisher"])}</a> ({src["year"]})<br>',
+        parts += [f"<p><b>Source</b><br><i>{h(src['title'])}</i> by {h(src['author'])} ({h(src['publisher'])}, {src['year']})<br>",
                   f'<a href="{h(src["content"])}">{h(src.get("content_label", "Read the source"))}</a> · ',
-                  f'<a href="{h(src["page"])}">Publication page</a> · <a href="{h(src["website"])}">{h(src["website"])}</a><br>',
-                  f'Contact: <a href="{h(src["contact"])}">{h(src["contact"])}</a> · {h(src.get("mail", ""))}<br>',
-                  f'License: <a href="{h(src["license_url"])}">{h(src["license"])}</a></p>']
+                  f'<a href="{h(src["page"])}">Publication page</a> · <a href="{h(src["website"])}">Publisher website</a> · ',
+                  f'<a href="{h(src["contact"])}">Contact the publisher</a></p>']
     parts += [f"<p>{h(e['summary'])}</p>", "<p><b>You'll learn to:</b></p><ul>"]
     parts += [f"<li>{h(x)}</li>" for x in e["learn"]] + ["</ul>", "<p><b>Chapters</b></p><p>"]
     parts += [f"{hms(s)} {h(t)}<br>" for s, t in e["chapters"]] + ["</p>", "<p><b>Takeaways</b></p><ul>"]
@@ -58,6 +56,9 @@ def notes_html(e, page):
     parts += [f"<li>{h(q)}</li>" for q, _ in e["questions"]] + ["</ol>", "<p><b>Links</b></p><ul>"]
     parts += [f'<li><a href="{page}">Episode page with full transcript and answers</a></li>']
     parts += [f'<li><a href="{h(u)}">{h(t)}</a></li>' for t, u in e["links"]] + ["</ul>"]
+    for src in sr["sources"]:
+        parts += [f"<p>{h(src['publisher'])}: {h(src.get('mail', ''))}. License: "
+                  f'<a href="{h(src["license_url"])}">{h(src["license"])}</a></p>']
     parts += [f"<p>{h(sr['note'])}</p>", f"<p>{h(show['disclosure'])}</p>"]
     return "".join(parts)
 
