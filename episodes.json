@@ -85,7 +85,7 @@
   "number": 2,
   "type": "full",
   "name": "Build the Organization Before the Deadline",
-  "published": "2026-12-13T00:30:00-05:00",
+  "published": "2026-12-12T22:35:00-05:00",
   "summary": "Before you raise a dollar for an election, you need a structure. Jules and Eli walk through the two legal boxes every political organization fits into (as the book described them in 2019), how to run one without legal trouble, why political fundraising is harder than charity fundraising, and the book's sample election timeline. Covers chapters 7-9 (printed pp. 35-43) and the sample timeline (pp. 121-123).",
   "learn": [
    "Explain why raising money to influence an election requires an organization",
@@ -173,7 +173,7 @@
   "number": 3,
   "type": "full",
   "name": "A Candidate You Like Versus a Candidate Who Can Deliver",
-  "published": "2026-12-13T01:00:00-05:00",
+  "published": "2026-12-12T22:40:00-05:00",
   "summary": "Inspiration isn't a strategy. Theo and Jules walk through the book's system for choosing candidates: a questionnaire, an interview and outside corroboration on your issue; six electability questions; candidate research; how to read a poll; and how to recruit and train candidates yourself. Covers chapters 10-14 (printed pp. 46-63).",
   "learn": [
    "Use the three-step check of a candidate's position: questionnaire, interview, corroboration",
@@ -261,7 +261,7 @@
   "number": 4,
   "type": "full",
   "name": "Turn Support into Effective Election Work",
-  "published": "2026-12-13T01:30:00-05:00",
+  "published": "2026-12-12T22:45:00-05:00",
   "summary": "You don't need a big budget to help a candidate win. Eli and Jules walk the book's menu of options, each rated for cost, risk, reward and timing; make the case for independent expenditures and their legal and political risks; and cover messaging, media, delivery, contrast, vendors and voter lists. Covers chapters 15-19 (printed pp. 66-87).",
   "learn": [
    "Choose ways to help a candidate by cost, risk, reward and timing",
@@ -353,7 +353,7 @@
   "number": 5,
   "type": "full",
   "name": "Election Night Is Not the Finish Line",
-  "published": "2026-12-13T02:00:00-05:00",
+  "published": "2026-12-12T22:50:00-05:00",
   "summary": "What you say after the votes are counted shapes your reputation. Nora and Eli cover electoral coalitions, how to report results honestly and quickly to candidates, leaders, supporters and media, how to handle a loss, when to hire a lobbyist, and how to build legislative coalitions with unconventional allies. Covers chapter 20 (printed pp. 88-89) and chapters 21-25 (pp. 92-99, 102-105).",
   "learn": [
    "Find and work with electoral allies, and plan for disagreement",
@@ -445,7 +445,7 @@
   "number": 6,
   "type": "full",
   "name": "Make the Case, Handle the Setback, Keep Going",
-  "published": "2026-12-13T02:30:00-05:00",
+  "published": "2026-12-12T22:55:00-05:00",
   "summary": "The series finale. Nora and Theo cover how to contact officials, prepare for a meeting, give testimony, help officials before you need them, play offense and defense through political cycles, and say thank you, plus the book's conclusion and 50CAN's stated values. Covers chapters 26-30 (printed pp. 106-115) and the conclusion (pp. 118-120), with a one-minute recap of the whole series.",
   "learn": [
    "Generate civil, in-district constituent contact that officials notice",
@@ -538,5 +538,393 @@
    ]
   ],
   "seconds": 1173.890612
+ },
+ {
+  "id": "50can-ac-e01",
+  "series": "50CAN Advocacy Campaigns",
+  "number": 1,
+  "type": "full",
+  "name": "Don't Skip Steps",
+  "published": "2026-12-13T00:40:00-05:00",
+  "summary": "Season 2 opens with The 50CAN Guide to Building Advocacy Campaigns by Marc Porter Magee. Nora and Eli cover the preface, what the book means by advocacy and by a campaign, and its three-step method: clarify goals, match strategy to the environment, select winning tactics. Includes the author's Race to the Top campaign in Connecticut, the mountain metaphor, keeping an eye on the weather, and defining a win before you start, plus a one-district Budget Daylight example (hypothetical). Covers the preface and chapters 1-2 (printed pp. 9-24).",
+  "learn": [
+   "Explain advocacy as the book defines it: concrete solutions, organized into campaigns with a beginning, middle and end",
+   "Name the three steps in order and spot when a group is talking tactics first",
+   "Tell a vision from a goal, and a strategy from a tactic",
+   "Pick out the goals, strategies and tactics in a real campaign",
+   "Define a win before starting: what matters most, what must be in place, where you could compromise"
+  ],
+  "takeaways": [
+   "Don't skip steps: goals, then strategy, then tactics.",
+   "Pick a peak, not a mountain. A vision isn't a goal.",
+   "Write down what a win looks like before you begin.",
+   "When conditions change, run the steps again instead of abandoning them.",
+   "Start in your own backyard, where you can see the decision maker and learn fast."
+  ],
+  "questions": [
+   [
+    "What are the book's three steps for building an advocacy campaign, in order?",
+    "Clarify goals, match strategy to the environment, and select winning tactics (p. 18)."
+   ],
+   [
+    "In the book's mountain picture, what is the difference between a vision and a goal?",
+    "The vision is to climb a mountain; the goal is the specific destination on the mountain where you will plant your flag (p. 19)."
+   ],
+   [
+    "Before you start, what three questions does the book say to answer about your destination?",
+    "Which parts of your goals are most important? What needs to be in place for you to make a difference? Where could you compromise? (p. 23)"
+   ]
+  ],
+  "links": [
+   [
+    "CT Mirror, March 4, 2010: Connecticut not a Race to the Top round one finalist",
+    "https://ctmirror.org/2010/03/04/connecticut-wont-get-federal-stimulus-dollars-round-school-reform/"
+   ],
+   [
+    "CT Mirror, July 27, 2010: Connecticut out of the running again",
+    "https://ctmirror.org/2010/07/27/connecticut-out-running-again-race-top-grant/"
+   ]
+  ],
+  "file": "50CAN_AC_E01_Dont_Skip_Steps.mp3",
+  "bytes": 14864235,
+  "chapters": [
+   [
+    0,
+    "Intro and cold open: tactics first"
+   ],
+   [
+    58,
+    "About this episode and season"
+   ],
+   [
+    115,
+    "The preface"
+   ],
+   [
+    182,
+    "Chapter 1: the big wide world of advocacy"
+   ],
+   [
+    378,
+    "Chapter 2: the three steps"
+   ],
+   [
+    445,
+    "Climbing the mountain: goal, path, steps"
+   ],
+   [
+    519,
+    "Marc's Race to the Top story"
+   ],
+   [
+    705,
+    "Keep an eye on the weather; define the win"
+   ],
+   [
+    803,
+    "Pressure test"
+   ],
+   [
+    964,
+    "Worked example (hypothetical): Budget Daylight, one district"
+   ],
+   [
+    1118,
+    "Recall questions and takeaways"
+   ]
+  ],
+  "seconds": 1238.569796
+ },
+ {
+  "id": "50can-ac-e02",
+  "series": "50CAN Advocacy Campaigns",
+  "number": 2,
+  "type": "full",
+  "name": "Clarify the Goal, Then Choose the Path",
+  "published": "2026-12-13T00:41:00-05:00",
+  "summary": "Jules and Theo take steps one and two in depth. Clarify goals: start with values (Elliot Haspel's story), listen and learn with a listening tour (Atnre Alleyne's story), and craft a vision with four change lenses: community, competition, performance and pluralism, including Michelle Rhee's reflection on her time in D.C. Then match strategy to the environment: elite negotiation, social movements, expert communities and emergent networks, with May Amoyaw's school gardens and the book's strategy checklist. Covers chapters 3-4 (printed pp. 25-48).",
+  "learn": [
+   "Clarify a goal in three moves: values, listening, vision",
+   "Plan a listening tour with the book's before-and-after questions",
+   "Test a goal against the four change lenses to find blind spots",
+   "Describe the four advocacy strategies and recognize each in real campaigns",
+   "Score your situation on the strategy checklist and choose two paths"
+  ],
+  "takeaways": [
+   "Values rooted in real experience are the ones that hold up when the campaign gets hard.",
+   "Go on a listening tour before choosing your goal, and track what people ask of you.",
+   "Use the change lenses to find blind spots; don't force a lens that doesn't fit.",
+   "Rank the strategies, check whether any missing factor is a dealbreaker, and pick two.",
+   "The lenses are 50CAN's own framework, and the book doesn't cite the research behind the four strategies."
+  ],
+  "questions": [
+   [
+    "What three steps does the book give for clarifying a goal?",
+    "Start with values, listen and learn (going on a listening tour before choosing goals), and craft a vision (p. 27)."
+   ],
+   [
+    "Name the four change lenses.",
+    "Community, competition, performance and pluralism (p. 30)."
+   ],
+   [
+    "Name the four advocacy strategies. Which did May Amoyaw choose for her school gardens?",
+    "Elite negotiation, social movements, expert communities and emergent networks (p. 40). May chose emergent networks (p. 42)."
+   ]
+  ],
+  "links": [
+   [
+    "Listening tour questionnaire, change lens checklist and strategy checklist (book PDF, printed pp. 85-90)",
+    "https://50can.org/wp-content/uploads/2023/09/Guidebook_PDF_download-1.pdf"
+   ]
+  ],
+  "file": "50CAN_AC_E02_Clarify_the_Goal_Then_Choose_the_Path.mp3",
+  "bytes": 19313746,
+  "chapters": [
+   [
+    0,
+    "Intro and cold open: winning without solving"
+   ],
+   [
+    52,
+    "About this episode"
+   ],
+   [
+    81,
+    "Chapter 3: start with values (Elliot's story)"
+   ],
+   [
+    195,
+    "Listening tours (Atnre's story)"
+   ],
+   [
+    328,
+    "The four change lenses"
+   ],
+   [
+    466,
+    "Michelle Rhee's reflection and the lens quiz"
+   ],
+   [
+    693,
+    "Chapter 4: four strategies"
+   ],
+   [
+    812,
+    "May's school gardens and the strategy quiz"
+   ],
+   [
+    967,
+    "The strategy checklist"
+   ],
+   [
+    1048,
+    "Pressure test"
+   ],
+   [
+    1243,
+    "Worked example (hypothetical): lenses and strategies"
+   ],
+   [
+    1496,
+    "Recall questions and takeaways"
+   ]
+  ],
+  "seconds": 1609.351837
+ },
+ {
+  "id": "50can-ac-e03",
+  "series": "50CAN Advocacy Campaigns",
+  "number": 3,
+  "type": "full",
+  "name": "Tactics, Stories and Power Maps",
+  "published": "2026-12-13T00:42:00-05:00",
+  "summary": "Theo and Nora cover step three, tactics: Vallay Varro's Minnesota pre-K campaign and its blindfold photo book, the book's top tactics for each strategy, storytelling that answers who, what and why now (with Martín Pérez Jr.'s story), and power mapping in four steps, with the book's after-school example. Covers chapters 5-7 (printed pp. 49-64).",
+  "learn": [
+   "Recognize tactics in a real campaign and match them to a strategy",
+   "Tell a short advocacy story that answers who, what and why now",
+   "Build a landscape analysis by support and influence",
+   "Choose a target and map the people who influence them",
+   "Turn a power map into one meeting with one clear ask"
+  ],
+  "takeaways": [
+   "Choose tactics to fit the strategy you picked, not the other way around.",
+   "When facts aren't enough, a simple call to action and a clear image can move a decision maker; aim it at someone with authority to act.",
+   "Keep your story simple and specific about urgency. If it's someone else's story, ask first.",
+   "Map support and influence, pick the best target, and work through their influencers openly.",
+   "Confirm current campaign finance and lobbying rules with officials before using those tactics."
+  ],
+  "questions": [
+   [
+    "What three questions does the book say a strong advocacy story answers?",
+    "Who? What? Why now? (p. 55)"
+   ],
+   [
+    "What are the four steps of power mapping?",
+    "Map the landscape by support and influence, choose your targets, identify their influencers, and make a plan (p. 60)."
+   ],
+   [
+    "In Vallay Varro's campaign, what was the visual metaphor, and what did the team do with the photos?",
+    "The state was blindfolding parents. Supporters sent photos of themselves in blindfolds; the team ran ads around the clock on a news site lawmakers read and hand-delivered a photo book to the governor's office (pp. 50-51)."
+   ]
+  ],
+  "links": [
+   [
+    "Top tactics checklist, storytelling worksheet, landscape analysis and power map (book PDF, printed pp. 91-96)",
+    "https://50can.org/wp-content/uploads/2023/09/Guidebook_PDF_download-1.pdf"
+   ],
+   [
+    "Maine Ethics Commission (lobbyist disclosure and campaign finance)",
+    "https://www.maine.gov/ethics/"
+   ]
+  ],
+  "file": "50CAN_AC_E03_Tactics_Stories_and_Power_Maps.mp3",
+  "bytes": 15198763,
+  "chapters": [
+   [
+    0,
+    "Intro and cold open: the blindfold photo book"
+   ],
+   [
+    28,
+    "About this episode"
+   ],
+   [
+    56,
+    "Chapter 5: tactics"
+   ],
+   [
+    79,
+    "Vallay's pre-K campaign"
+   ],
+   [
+    294,
+    "Top tactics for each strategy"
+   ],
+   [
+    385,
+    "Chapter 6: who, what and why now"
+   ],
+   [
+    460,
+    "Martín's story"
+   ],
+   [
+    605,
+    "Chapter 7: power mapping"
+   ],
+   [
+    693,
+    "Mapping a city"
+   ],
+   [
+    779,
+    "Pressure test"
+   ],
+   [
+    936,
+    "Worked example (hypothetical): tactics, story, power map"
+   ],
+   [
+    1133,
+    "Recall questions and takeaways"
+   ]
+  ],
+  "seconds": 1266.442449
+ },
+ {
+  "id": "50can-ac-e04",
+  "series": "50CAN Advocacy Campaigns",
+  "number": 4,
+  "type": "full",
+  "name": "Start With No, Then Put It All Together",
+  "published": "2026-12-13T00:43:00-05:00",
+  "summary": "The season finale. Eli and Jules cover negotiation (start with no, strengthen your BATNA, build a three-sided box) with Derrell Bradford's New Jersey tenure campaign, then assemble the one-page campaign plan, draw your advocacy world, and meet 50CAN's community and PORCH values as the book presents them in 2017. Covers chapters 8-11 (printed pp. 65-84), with a one-minute season recap. Resources (printed pp. 85-102): listening tour questionnaire, change lens checklist, strategy checklist, top tactics checklist, storytelling worksheet, landscape analysis and power map, negotiation worksheet, campaign plan, and a 12-month advocacy planner.",
+  "learn": [
+   "Decide your deal-breakers before you negotiate, grounded in what makes a difference",
+   "Develop and honestly assess your best alternative to a negotiated agreement",
+   "Apply pressure from three sides while leaving the other side a way to say yes",
+   "Put goal, two strategies, tactics, a win and obstacles on one page",
+   "Decide what sits at the center of your advocacy world"
+  ],
+  "takeaways": [
+   "Write down what you'll refuse before the negotiation starts.",
+   "Build your BATNA early and judge every offer against it honestly.",
+   "Leave the fourth side open so the other side can take the credit.",
+   "Put the plan on one page, expect to revise it, and celebrate milestones.",
+   "Supporters notice whether they're working for the cause or for you."
+  ],
+  "questions": [
+   [
+    "What does BATNA stand for, and when does the book say to develop it?",
+    "Best Alternative To a Negotiated Agreement. Develop it before negotiations are underway: it builds leverage and keeps you from walking away from a compromise better than your next best alternative (p. 66)."
+   ],
+   [
+    "Why does the book's box have only three sides?",
+    "So the other person can embrace the compromise and be celebrated for it, the ultimate win-win (p. 66)."
+   ],
+   [
+    "Name the five parts of the one-page campaign plan.",
+    "Goal, two strategies, tactics linked to each strategy, what a win looks like, and potential obstacles (pp. 71-72)."
+   ]
+  ],
+  "links": [
+   [
+    "All worksheets from the Resources section (book PDF, printed pp. 85-102)",
+    "https://50can.org/wp-content/uploads/2023/09/Guidebook_PDF_download-1.pdf"
+   ]
+  ],
+  "file": "50CAN_AC_E04_Start_With_No_Then_Put_It_All_Together.mp3",
+  "bytes": 15271563,
+  "chapters": [
+   [
+    0,
+    "Intro and cold open: the second dealership"
+   ],
+   [
+    45,
+    "About this episode"
+   ],
+   [
+    66,
+    "Chapter 8: start with no, BATNA, three-sided box"
+   ],
+   [
+    234,
+    "Derrell's New Jersey negotiation"
+   ],
+   [
+    370,
+    "Chapter 9: the one-page campaign plan"
+   ],
+   [
+    485,
+    "Chapter 10: draw your world"
+   ],
+   [
+    580,
+    "Chapter 11: the 50CAN community and PORCH values"
+   ],
+   [
+    712,
+    "Resources: the worksheets"
+   ],
+   [
+    740,
+    "Pressure test"
+   ],
+   [
+    878,
+    "Worked example (hypothetical): negotiation and the full plan"
+   ],
+   [
+    1085,
+    "Recall questions"
+   ],
+   [
+    1138,
+    "Season recap and takeaways"
+   ]
+  ],
+  "seconds": 1272.502857
  }
 ]
