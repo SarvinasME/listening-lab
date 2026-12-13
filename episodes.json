@@ -438,5 +438,105 @@
    ]
   ],
   "seconds": 1339.611429
+ },
+ {
+  "id": "50can-e06",
+  "series": "50CAN",
+  "number": 6,
+  "type": "full",
+  "name": "Make the Case, Handle the Setback, Keep Going",
+  "published": "2026-12-13T02:30:00-05:00",
+  "summary": "The series finale. Nora and Theo cover how to contact officials, prepare for a meeting, give testimony, help officials before you need them, play offense and defense through political cycles, and say thank you, plus the book's conclusion and 50CAN's stated values. Covers chapters 26-30 (printed pp. 106-115) and the conclusion (pp. 118-120), with a one-minute recap of the whole series.",
+  "learn": [
+   "Generate civil, in-district constituent contact that officials notice",
+   "Prepare a meeting around two or three points, a small team, a leave-behind and a closing question",
+   "Give brief, slow, respectful testimony",
+   "Use political cycles: push hard with momentum, rebuild on defense, keep positive bills ready",
+   "Make gratitude an organizational habit"
+  ],
+  "takeaways": [
+   "Contacts help when they're civil, fair and from the district; back blitzes with face-to-face meetings.",
+   "End every meeting by asking what more information would help; the answer shows what they're struggling with.",
+   "Help officials during the off-season, before you need their vote.",
+   "Treat the political cycle like the tide: take ground with momentum, defend and rebuild during reversals.",
+   "Say thank you often, and publicly where the law allows."
+  ],
+  "questions": [
+   [
+    "According to the book, what makes constituent contacts helpful even when officials complain about them?",
+    "They are almost always helpful if the people contacting the official are civil and fair and live in the district; even a form letter shows a voter took the time (p. 106)."
+   ],
+   [
+    "What question does the book suggest ending a meeting with, and why?",
+    "Ask if there is any additional information you could provide that would be helpful. It offers your help, and the answer often reveals what the official is struggling with (p. 109)."
+   ],
+   [
+    "What two ways does the book say the best advocates take advantage of political cycles?",
+    "With momentum, they push fast and hard to take ground; after a reversal, they don't get discouraged: they prepare for downturns, defend their wins and keep positive legislation ready (pp. 113-114)."
+   ]
+  ],
+  "links": [
+   [
+    "Maine Ethics Commission (lobbyist disclosure and campaign finance)",
+    "https://www.maine.gov/ethics/"
+   ],
+   [
+    "Maine Legislature",
+    "https://legislature.maine.gov/"
+   ]
+  ],
+  "file": "50CAN_E06_Make_the_Case_Handle_the_Setback_Keep_Going.mp3",
+  "bytes": 14088217,
+  "chapters": [
+   [
+    0,
+    "Intro and cold open: mixed messages from officials"
+   ],
+   [
+    61,
+    "About this episode"
+   ],
+   [
+    93,
+    "Chapter 26: contacting elected officials"
+   ],
+   [
+    204,
+    "Chapter 27: preparing for a meeting"
+   ],
+   [
+    317,
+    "Chapter 28: giving testimony"
+   ],
+   [
+    390,
+    "Help officials first"
+   ],
+   [
+    457,
+    "Chapter 29: offense and defense"
+   ],
+   [
+    605,
+    "Chapter 30: saying thank you"
+   ],
+   [
+    691,
+    "The book's conclusion and 50CAN's values"
+   ],
+   [
+    760,
+    "Pressure test"
+   ],
+   [
+    871,
+    "Worked example (hypothetical): Budget Daylight meeting and testimony"
+   ],
+   [
+    980,
+    "Series recap, recall questions and takeaways"
+   ]
+  ],
+  "seconds": 1173.890612
  }
 ]
