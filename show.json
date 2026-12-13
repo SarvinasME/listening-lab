@@ -1,13 +1,14 @@
 {
- "title": "Liberty Lodestar Podcast",
+ "title": "Liberty Lodestar Lab",
  "site": "https://sarvinasme.github.io/listening-lab",
  "author": "Liberty Lodestar",
- "description": "Clarity. Conviction. Action. Two hosts talk through the books, manuals and reports behind effective campaigns, activism and advocacy, so you can learn what we're learning. From Liberty Lodestar Consulting.",
+ "description": "For campaigners, activists and advocates who never stop learning. Clarity. Conviction. Action. Two hosts talk through the books, manuals and reports behind effective campaigns, activism and advocacy. LibertyLodestar.com",
  "disclosure": "Hosts are fictional characters with AI-generated voices; scripts are written with AI assistance and checked against the source.",
  "copyright": "Liberty Lodestar. Episodes adapt source works under their own licenses; see each episode's notes.",
  "block": true,
  "type": "serial",
  "retain_after_listening": false,
  "link": "https://libertylodestar.com/",
- "tagline": "Clarity. Conviction. Action."
+ "tagline": "Clarity. Conviction. Action.",
+ "mission": "For campaigners, activists and advocates who never stop learning."
 }
