@@ -74,14 +74,14 @@
     "https://legislature.maine.gov/"
    ]
   ],
-  "series": "50CAN",
+  "series": "50CAN Political Advocacy",
   "number": 1,
   "name": "Why Good Ideas Need Political Power",
   "type": "full"
  },
  {
   "id": "50can-e02",
-  "series": "50CAN",
+  "series": "50CAN Political Advocacy",
   "number": 2,
   "type": "full",
   "name": "Build the Organization Before the Deadline",
@@ -169,7 +169,7 @@
  },
  {
   "id": "50can-e03",
-  "series": "50CAN",
+  "series": "50CAN Political Advocacy",
   "number": 3,
   "type": "full",
   "name": "A Candidate You Like Versus a Candidate Who Can Deliver",
@@ -257,7 +257,7 @@
  },
  {
   "id": "50can-e04",
-  "series": "50CAN",
+  "series": "50CAN Political Advocacy",
   "number": 4,
   "type": "full",
   "name": "Turn Support into Effective Election Work",
@@ -349,7 +349,7 @@
  },
  {
   "id": "50can-e05",
-  "series": "50CAN",
+  "series": "50CAN Political Advocacy",
   "number": 5,
   "type": "full",
   "name": "Election Night Is Not the Finish Line",
@@ -441,7 +441,7 @@
  },
  {
   "id": "50can-e06",
-  "series": "50CAN",
+  "series": "50CAN Political Advocacy",
   "number": 6,
   "type": "full",
   "name": "Make the Case, Handle the Setback, Keep Going",

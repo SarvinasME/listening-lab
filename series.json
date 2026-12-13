@@ -1,5 +1,5 @@
 {
- "50CAN": {
+ "50CAN Political Advocacy": {
   "season": 1,
   "total": 6,
   "shareable": true,
@@ -20,5 +20,27 @@
    }
   ],
   "note": "Not affiliated with or endorsed by 50CAN. The book's 2019 legal and procedural descriptions are historical, not current guidance; this adaptation is shared under the same license."
+ },
+ "50CAN Advocacy Campaigns": {
+  "season": 2,
+  "total": 4,
+  "shareable": true,
+  "sources": [
+   {
+    "title": "The 50CAN Guide to Building Advocacy Campaigns",
+    "author": "Marc Porter Magee, Ph.D.",
+    "publisher": "50CAN, Inc.",
+    "year": 2017,
+    "website": "https://50can.org/",
+    "page": "https://50can.org/publication/50can-guidebook/",
+    "content": "https://50can.org/wp-content/uploads/2023/09/Guidebook_PDF_download-1.pdf",
+    "content_label": "Free PDF",
+    "contact": "https://50can.org/contact-us/",
+    "mail": "50CAN, 1380 Monroe St NW, #413, Washington, DC 20010",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+   }
+  ],
+  "note": "Not affiliated with or endorsed by 50CAN. Program descriptions and resources in the 2017 book are historical; this adaptation is shared under the same license."
  }
 }
