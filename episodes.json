@@ -346,5 +346,97 @@
    ]
   ],
   "seconds": 1708.59102
+ },
+ {
+  "id": "50can-e05",
+  "series": "50CAN",
+  "number": 5,
+  "type": "full",
+  "name": "Election Night Is Not the Finish Line",
+  "published": "2026-12-13T02:00:00-05:00",
+  "summary": "What you say after the votes are counted shapes your reputation. Nora and Eli cover electoral coalitions, how to report results honestly and quickly to candidates, leaders, supporters and media, how to handle a loss, when to hire a lobbyist, and how to build legislative coalitions with unconventional allies. Covers chapter 20 (printed pp. 88-89) and chapters 21-25 (pp. 92-99, 102-105).",
+  "learn": [
+   "Find and work with electoral allies, and plan for disagreement",
+   "Write post-election reports that are quick, honest and humble",
+   "Tailor results for candidates, political leaders, supporters and media",
+   "Turn a loss into lessons, relationships and a stronger base",
+   "Decide whether you need a lobbyist and keep your own relationships with officials"
+  ],
+  "takeaways": [
+   "Report quickly and honestly; let the candidate have most of the credit, and say 'helped.'",
+   "Write every memo as if it will be shared widely.",
+   "Give supporters the full, realistic accounting: results, spending, what worked and what didn't.",
+   "Politics is cyclical, but every loss deserves a candid analysis and a few simple goals.",
+   "Don't let a lobbyist become your face; over-communicate with coalition partners and look for unconventional allies."
+  ],
+  "questions": [
+   [
+    "What are the book's three general guidelines for post-election reporting?",
+    "Evaluate your results honestly against your goals, be humble and realistic about credit, and do it quickly (p. 93)."
+   ],
+   [
+    "Name one way the book says you can get a victory out of a loss.",
+    "Officials after a close race may be more open to working with you; your work may embolden future candidates and teach you lessons; or you may gain a more motivated grassroots base (p. 98)."
+   ],
+   [
+    "What four questions does the book say to ask before hiring a lobbyist?",
+    "Do they have a good reputation? Can you afford them? Will they work hard for you? Do they believe in what you're doing? (p. 103)"
+   ]
+  ],
+  "links": [
+   [
+    "Maine Ethics Commission (lobbyist registration and campaign finance)",
+    "https://www.maine.gov/ethics/"
+   ]
+  ],
+  "file": "50CAN_E05_Election_Night_Is_Not_the_Finish_Line.mp3",
+  "bytes": 16076783,
+  "chapters": [
+   [
+    0,
+    "Intro and cold open: the morning after"
+   ],
+   [
+    77,
+    "About this episode"
+   ],
+   [
+    123,
+    "Chapter 20: electoral coalitions"
+   ],
+   [
+    264,
+    "Chapter 21: making sure your work is noticed"
+   ],
+   [
+    370,
+    "Chapter 22: what to tell candidates, leaders, supporters and media"
+   ],
+   [
+    594,
+    "Chapter 23: handling lost elections"
+   ],
+   [
+    735,
+    "Chapter 24: choosing a lobbyist"
+   ],
+   [
+    874,
+    "Chapter 25: legislative coalitions"
+   ],
+   [
+    1024,
+    "Pressure test"
+   ],
+   [
+    1135,
+    "Worked example (hypothetical): two post-election memos"
+   ],
+   [
+    1224,
+    "Recall questions and takeaways"
+   ]
+  ],
+  "seconds": 1339.611429
  }
 ]
