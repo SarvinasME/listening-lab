@@ -254,5 +254,97 @@
    ]
   ],
   "seconds": 1662.275918
+ },
+ {
+  "id": "50can-e04",
+  "series": "50CAN",
+  "number": 4,
+  "type": "full",
+  "name": "Turn Support into Effective Election Work",
+  "published": "2026-12-13T01:30:00-05:00",
+  "summary": "You don't need a big budget to help a candidate win. Eli and Jules walk the book's menu of options, each rated for cost, risk, reward and timing; make the case for independent expenditures and their legal and political risks; and cover messaging, media, delivery, contrast, vendors and voter lists. Covers chapters 15-19 (printed pp. 66-87).",
+  "learn": [
+   "Choose ways to help a candidate by cost, risk, reward and timing",
+   "Explain why the book calls independent expenditures the ultimate goal, and what coordination risks",
+   "Apply the three messaging principles: repetition, winning issues, polling-matched targeting",
+   "Match the medium to the audience and design for the mailbox-to-trash-can moment",
+   "Hire vendors without handing over your judgment"
+  ],
+  "takeaways": [
+   "Small budgets still have options: meetings, volunteering, workshops and direct donations.",
+   "You can't really start too early, but you can be too late: be underway before early voting begins.",
+   "Independent expenditures bring the most control and the most legal and political risk; get your coordination rules in writing.",
+   "Repeat a few messages to the right undecided groups, at least three contacts each.",
+   "Contrast is fair if it's true, relevant and not misleading; you remain the boss of your vendors."
+  ],
+  "questions": [
+   [
+    "According to the book, what happens if an independent expenditure is coordinated with a candidate?",
+    "It becomes an in-kind contribution to the candidate, usually over the limit, which is a serious campaign finance violation (p. 78)."
+   ],
+   [
+    "Why does the book warn against a new direct-mail theme unless you can afford at least three mailings?",
+    "Repetition is the key to political messaging; fewer mailings likely won't be heard enough to matter (p. 80)."
+   ],
+   [
+    "What are the most important parts of a visual ad, according to the book?",
+    "Good images and strong headlines; supporting text is secondary (p. 84)."
+   ]
+  ],
+  "links": [
+   [
+    "Maine Ethics Commission (independent expenditures, PACs)",
+    "https://www.maine.gov/ethics/"
+   ]
+  ],
+  "file": "50CAN_E04_Turn_Support_into_Effective_Election_Work.mp3",
+  "bytes": 20504539,
+  "chapters": [
+   [
+    0,
+    "Intro and cold open: three thousand dollars and twelve volunteers"
+   ],
+   [
+    76,
+    "About this episode"
+   ],
+   [
+    119,
+    "Chapter 15: the menu of ways to help a candidate"
+   ],
+   [
+    657,
+    "Too early vs. too late"
+   ],
+   [
+    695,
+    "Chapter 16: independent expenditures"
+   ],
+   [
+    818,
+    "Chapter 17: a clear message"
+   ],
+   [
+    1018,
+    "Chapter 18: medium, delivery and contrast"
+   ],
+   [
+    1197,
+    "Chapter 19: vendors and voter lists"
+   ],
+   [
+    1331,
+    "Pressure test"
+   ],
+   [
+    1476,
+    "Worked example (hypothetical): relationship or reach?"
+   ],
+   [
+    1588,
+    "Recall questions and takeaways"
+   ]
+  ],
+  "seconds": 1708.59102
  }
 ]
