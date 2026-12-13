@@ -30,24 +30,34 @@ def hms(s):
     return f"{s // 3600:02d}:{s % 3600 // 60:02d}:{s % 60:02d}"
 
 
+def plain_credit(e):
+    """Plain-text source credit that leads the description in apps that don't render HTML."""
+    out = []
+    for src in series[e["series"]]["sources"]:
+        out.append(f"Source: {src['title']} by {src['author']}, {src['publisher']} ({src['year']}). "
+                   f"{src['website']} | Read it: {src['content']} | Contact: {src['contact']}.")
+    return " ".join(out)
+
+
 def notes_html(e, page):
     """Show notes as simple HTML that podcast apps display (p, ul, li, a)."""
     h = html.escape
-    parts = [f"<p>{h(e['summary'])}</p>", "<p><b>You'll learn to:</b></p><ul>"]
+    sr = series[e["series"]]
+    parts = []  # source owner first: name, website, direct content link, contact
+    for src in sr["sources"]:
+        parts += [f"<p><b>Source:</b> <i>{h(src['title'])}</i> by {h(src['author'])}, "
+                  f'<a href="{h(src["website"])}">{h(src["publisher"])}</a> ({src["year"]})<br>',
+                  f'<a href="{h(src["content"])}">{h(src.get("content_label", "Read the source"))}</a> · ',
+                  f'<a href="{h(src["page"])}">Publication page</a> · <a href="{h(src["website"])}">{h(src["website"])}</a><br>',
+                  f'Contact: <a href="{h(src["contact"])}">{h(src["contact"])}</a> · {h(src.get("mail", ""))}<br>',
+                  f'License: <a href="{h(src["license_url"])}">{h(src["license"])}</a></p>']
+    parts += [f"<p>{h(e['summary'])}</p>", "<p><b>You'll learn to:</b></p><ul>"]
     parts += [f"<li>{h(x)}</li>" for x in e["learn"]] + ["</ul>", "<p><b>Chapters</b></p><p>"]
     parts += [f"{hms(s)} {h(t)}<br>" for s, t in e["chapters"]] + ["</p>", "<p><b>Takeaways</b></p><ul>"]
     parts += [f"<li>{h(x)}</li>" for x in e["takeaways"]] + ["</ul>", "<p><b>Test yourself</b> (answers on the episode page)</p><ol>"]
     parts += [f"<li>{h(q)}</li>" for q, _ in e["questions"]] + ["</ol>", "<p><b>Links</b></p><ul>"]
     parts += [f'<li><a href="{page}">Episode page with full transcript and answers</a></li>']
     parts += [f'<li><a href="{h(u)}">{h(t)}</a></li>' for t, u in e["links"]] + ["</ul>"]
-    sr = series[e["series"]]
-    parts += [f"<p><b>Source</b></p>"]
-    for src in sr["sources"]:
-        parts += [f"<p><i>{h(src['title'])}</i> by {h(src['author'])} ({h(src['publisher'])}, {src['year']})<br>",
-                  f'<a href="{h(src["content"])}">{h(src.get("content_label", "Read the source"))}</a> · ',
-                  f'<a href="{h(src["page"])}">Publication page</a> · <a href="{h(src["website"])}">Publisher website</a> · ',
-                  f'<a href="{h(src["contact"])}">Contact the publisher</a><br>{h(src.get("mail", ""))}<br>',
-                  f'License: <a href="{h(src["license_url"])}">{h(src["license"])}</a></p>']
     parts += [f"<p>{h(sr['note'])}</p>", f"<p>{h(show['disclosure'])}</p>"]
     return "".join(parts)
 
@@ -83,7 +93,7 @@ for e in eps:
     items.append(f"""    <item>
       <title>{escape(e['title'])}</title>
       <link>{page}</link>
-      <description>{escape(e['summary'])}</description>
+      <description>{escape(plain_credit(e) + ' ' + e['summary'])}</description>
       <content:encoded><![CDATA[{notes}]]></content:encoded>
       <enclosure url="{SITE}/episodes/{escape(e['file'])}" length="{e['bytes']}" type="audio/mpeg"/>
       <guid isPermaLink="false">{escape(e['id'])}</guid>
