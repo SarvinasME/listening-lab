@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Rebuild feed.xml and one web page per episode from show.json + episodes.json.
+"""Rebuild feed.xml and one web page per episode from show.json, series.json and episodes.json.
+Each source (or bundle of sources) is a series = an Apple Podcasts season. Titles are generated:
+"<SERIES> – Episode <n> of <total>: <name>" (bonus/trailer episodes: "<SERIES> – Bonus: <name>").
+Every episode's notes end with the series' source block: website, publication page, direct content
+link, contact, license. Publishing refuses to build a public feed if a series isn't marked shareable.
 Episode files live in episodes/: <file>.mp3 (with ID3 chapters), <id>.vtt (transcript).
 Add an episode: copy its MP3 and VTT into episodes/, add its entry to episodes.json, run this, commit, push.
 Remove an episode: delete its files and entry, run this, commit, push."""
@@ -10,7 +14,15 @@ from xml.sax.saxutils import escape
 
 show = json.load(open("show.json"))
 SITE = show["site"]
+series = json.load(open("series.json"))
 eps = sorted(json.load(open("episodes.json")), key=lambda e: e["published"], reverse=True)
+for e in eps:
+    sr = series[e["series"]]
+    if not show.get("block") and not sr.get("shareable"):
+        raise SystemExit(f"Series {e['series']} is not cleared for public sharing; fix series.json or keep block on.")
+    kind = e.get("type", "full")
+    e["title"] = (f"{e['series']} – Episode {e['number']} of {sr['total']}: {e['name']}" if kind == "full"
+                  else f"{e['series']} – {kind.title()}: {e['name']}")
 
 
 def hms(s):
@@ -28,7 +40,15 @@ def notes_html(e, page):
     parts += [f"<li>{h(q)}</li>" for q, _ in e["questions"]] + ["</ol>", "<p><b>Links</b></p><ul>"]
     parts += [f'<li><a href="{page}">Episode page with full transcript and answers</a></li>']
     parts += [f'<li><a href="{h(u)}">{h(t)}</a></li>' for t, u in e["links"]] + ["</ul>"]
-    parts += [f"<p>{h(e['credit'])}</p>", f"<p>{h(show['disclosure'])}</p>"]
+    sr = series[e["series"]]
+    parts += [f"<p><b>Source</b></p>"]
+    for src in sr["sources"]:
+        parts += [f"<p><i>{h(src['title'])}</i> by {h(src['author'])} ({h(src['publisher'])}, {src['year']})<br>",
+                  f'<a href="{h(src["content"])}">{h(src.get("content_label", "Read the source"))}</a> · ',
+                  f'<a href="{h(src["page"])}">Publication page</a> · <a href="{h(src["website"])}">Publisher website</a> · ',
+                  f'<a href="{h(src["contact"])}">Contact the publisher</a><br>{h(src.get("mail", ""))}<br>',
+                  f'License: <a href="{h(src["license_url"])}">{h(src["license"])}</a></p>']
+    parts += [f"<p>{h(sr['note'])}</p>", f"<p>{h(show['disclosure'])}</p>"]
     return "".join(parts)
 
 
@@ -69,7 +89,9 @@ for e in eps:
       <guid isPermaLink="false">{escape(e['id'])}</guid>
       <pubDate>{format_datetime(datetime.fromisoformat(e['published']))}</pubDate>
       <itunes:duration>{int(e['seconds'])}</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>{series[e['series']]['season']}</itunes:season>
+      <itunes:episode>{e['number']}</itunes:episode>
+      <itunes:episodeType>{e.get('type', 'full')}</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="{SITE}/episodes/{e['id']}.vtt" type="text/vtt"/>
     </item>""")
@@ -86,7 +108,8 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
     <itunes:author>{escape(show['author'])}</itunes:author>
     <itunes:image href="{SITE}/cover.png"/>
     <itunes:category text="Education"/>
-    <itunes:explicit>false</itunes:explicit>{flags}
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>{show.get('type', 'episodic')}</itunes:type>{flags}
 {chr(10).join(items)}
   </channel>
 </rss>

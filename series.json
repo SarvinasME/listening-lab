@@ -1,0 +1,24 @@
+{
+ "50CAN": {
+  "season": 1,
+  "total": 6,
+  "shareable": true,
+  "sources": [
+   {
+    "title": "The 50CAN Guide to Political Advocacy",
+    "author": "Jonathan Nikkila",
+    "publisher": "50CAN, Inc.",
+    "year": 2019,
+    "website": "https://50can.org/",
+    "page": "https://50can.org/publication/the-50can-guide-to-political-advocacy/",
+    "content": "https://50can.org/wp-content/uploads/2023/11/50CAN_PoliticalGuidebook-Web.pdf",
+    "content_label": "Free PDF",
+    "contact": "https://50can.org/contact-us/",
+    "mail": "50CAN, 1380 Monroe St NW, #413, Washington, DC 20010",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+   }
+  ],
+  "note": "Not affiliated with or endorsed by 50CAN. The book's 2019 legal and procedural descriptions are historical, not current guidance; this adaptation is shared under the same license."
+ }
+}
