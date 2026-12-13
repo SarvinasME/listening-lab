@@ -78,5 +78,93 @@
   "number": 1,
   "name": "Why Good Ideas Need Political Power",
   "type": "full"
+ },
+ {
+  "id": "50can-e02",
+  "series": "50CAN",
+  "number": 2,
+  "type": "full",
+  "name": "Build the Organization Before the Deadline",
+  "published": "2026-12-13T00:30:00-05:00",
+  "summary": "Before you raise a dollar for an election, you need a structure. Jules and Eli walk through the two legal boxes every political organization fits into (as the book described them in 2019), how to run one without legal trouble, why political fundraising is harder than charity fundraising, and the book's sample election timeline. Covers chapters 7-9 (printed pp. 35-43) and the sample timeline (pp. 121-123).",
+  "learn": [
+   "Explain why raising money to influence an election requires an organization",
+   "Name the two kinds of regulators and the five committee types the book described in 2019",
+   "List the regulatory questions to answer before raising or spending",
+   "Split political judgment and legal compliance between two people",
+   "Make the book's case to donors and plan for most asks to say no"
+  ],
+  "takeaways": [
+   "Don't pick a structure on IRS rules alone; your state's rules may require disclosure anyway.",
+   "Get named, dated answers to the regulatory questions before the first dollar.",
+   "Two people approve election spending (one for impact, one for compliance), and two people review the bank statements.",
+   "Lead fundraising with someone who has already given; expect most asks to say no.",
+   "Put the sample timeline on a wall: recruiting starts the summer before, and voter contact peaks in the final two months."
+  ],
+  "questions": [
+   [
+    "Which two kinds of regulators does the book say every political organization must satisfy?",
+    "The IRS, and your state or local election regulators. They operate independently, and you follow both sets of rules (p. 36)."
+   ],
+   [
+    "In the book's division-of-labor tip, which two roles should both approve election spending?",
+    "One person focused on political impact, and one focused on legal and financial compliance who is also the main contact with the election lawyer (p. 41)."
+   ],
+   [
+    "What four reasons does the book give for why political fundraising is harder than most nonprofit fundraising?",
+    "No tax benefit, public disclosure, the risk of controversy, and donors' other options, such as giving to candidates directly (p. 42)."
+   ]
+  ],
+  "links": [
+   [
+    "Maine Ethics Commission (campaign finance, Maine Clean Election Act)",
+    "https://www.maine.gov/ethics/"
+   ],
+   [
+    "Maine Ethics Commission PAC Guidebook (Spring 2026)",
+    "https://www.maine.gov/ethics/sites/maine.gov.ethics/files/inline-files/2026%20PAC%20Guidebook%20FINAL.pdf"
+   ]
+  ],
+  "file": "50CAN_E02_Build_the_Organization_Before_the_Deadline.mp3",
+  "bytes": 21274888,
+  "chapters": [
+   [
+    0,
+    "Intro and cold open: the boring question that saves campaigns"
+   ],
+   [
+    75,
+    "About this episode, and a 2019 legal caveat"
+   ],
+   [
+    176,
+    "Chapter 7: the two legal boxes"
+   ],
+   [
+    719,
+    "Chapter 8: running it without legal trouble"
+   ],
+   [
+    1007,
+    "Chapter 9: raising funds"
+   ],
+   [
+    1204,
+    "Pressure test"
+   ],
+   [
+    1338,
+    "The sample election timeline"
+   ],
+   [
+    1498,
+    "Worked example (hypothetical): a small Maine team"
+   ],
+   [
+    1622,
+    "Recall questions and takeaways"
+   ]
+  ],
+  "seconds": 1772.8
  }
 ]
