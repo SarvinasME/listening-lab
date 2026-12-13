@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>The Listening Lab</title>
+    <link>https://sarvinasme.github.io/listening-lab/</link>
+    <language>en-us</language>
+    <description>Two-host study episodes that talk through books, manuals and reports. Adapted for private, noncommercial study. Source works keep their own licenses; see each episode's notes.</description>
+    <copyright>Adapted for private, noncommercial study. Source works keep their own licenses; see each episode's notes.</copyright>
+    <itunes:author>The Listening Lab</itunes:author>
+    <itunes:image href="https://sarvinasme.github.io/listening-lab/cover.png"/>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>50CAN E01: Why Good Ideas Need Political Power</title>
+      <description>Why a good policy idea isn't enough: the two ways elections move policy, mapping who has the power to say yes, choosing an election objective, and building a plan with a cut number. Covers the introduction and section 1, chapters 3-6 (printed pp. 12-34). Adapted from The 50CAN Guide to Political Advocacy by Jonathan Nikkila, (c) 2019 50CAN, Inc., licensed CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0/). Hosts are fictional and not affiliated with 50CAN. The 2019 legal and procedural descriptions are historical, not current guidance.</description>
+      <enclosure url="https://github.com/SarvinasME/listening-lab/releases/download/50can-e01/50CAN_E01_Why_Good_Ideas_Need_Political_Power.mp3" length="28433599" type="audio/mpeg"/>
+      <guid isPermaLink="false">50can-e01</guid>
+      <pubDate>Sat, 12 Dec 2026 22:30:00 -0500</pubDate>
+      <itunes:duration>39:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
