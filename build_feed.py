@@ -2,8 +2,8 @@
 """Rebuild feed.xml and one web page per episode from show.json, series.json and episodes.json.
 Each source (or bundle of sources) is a series = an Apple Podcasts season. Titles are generated:
 "<SERIES> – Episode <n> of <total>: <name>" (bonus/trailer episodes: "<SERIES> – Bonus: <name>").
-Every episode's notes end with the series' source block: website, publication page, direct content
-link, contact, license. Publishing refuses to build a public feed if a series isn't marked shareable.
+Every episode's notes lead with its source block (the episode's own "sources" list if given, else the
+series'): content link, publication page, website, contact, license; missing fields are skipped. Publishing refuses to build a public feed if a series isn't marked shareable.
 Episode files live in episodes/: <file>.mp3 (with ID3 chapters), <id>.vtt (transcript).
 Add an episode: copy its MP3 and VTT into episodes/, add its entry to episodes.json, run this, commit, push.
 Remove an episode: delete its files and entry, run this, commit, push."""
@@ -30,12 +30,20 @@ def hms(s):
     return f"{s // 3600:02d}:{s % 3600 // 60:02d}:{s % 60:02d}"
 
 
+def sources_of(e):
+    """An episode may list its own sources (multi-source seasons); otherwise the series' sources apply."""
+    return e.get("sources") or series[e["series"]]["sources"]
+
+
 def plain_credit(e):
     """Plain-text source credit that leads the description in apps that don't render HTML."""
     out = []
-    for src in series[e["series"]]["sources"]:
+    for src in sources_of(e):
+        links = [f"{src.get('content_label', 'Free PDF')}: {src['content']}" if src.get("content") else "",
+                 f"Publisher website: {src['website']}" if src.get("website") else "",
+                 f"Contact the publisher: {src['contact']}" if src.get("contact") else ""]
         out.append(f"Source: {src['title']} by {src['author']} ({src['publisher']}, {src['year']}). "
-                   f"Free PDF: {src['content']} · Publisher website: {src['website']} · Contact the publisher: {src['contact']}")
+                   + " · ".join(x for x in links if x))
     return " ".join(out)
 
 
@@ -44,11 +52,13 @@ def notes_html(e, page):
     h = html.escape
     sr = series[e["series"]]
     parts = []  # source owner first, in Allen's layout: heading, citation, four links
-    for src in sr["sources"]:
+    for src in sources_of(e):
+        links = [f'<a href="{h(src["content"])}">{h(src.get("content_label", "Read the source"))}</a>' if src.get("content") else "",
+                 f'<a href="{h(src["page"])}">Publication page</a>' if src.get("page") else "",
+                 f'<a href="{h(src["website"])}">Publisher website</a>' if src.get("website") else "",
+                 f'<a href="{h(src["contact"])}">Contact the publisher</a>' if src.get("contact") else ""]
         parts += [f"<p><b>Source</b><br><i>{h(src['title'])}</i> by {h(src['author'])} ({h(src['publisher'])}, {src['year']})<br>",
-                  f'<a href="{h(src["content"])}">{h(src.get("content_label", "Read the source"))}</a> · ',
-                  f'<a href="{h(src["page"])}">Publication page</a> · <a href="{h(src["website"])}">Publisher website</a> · ',
-                  f'<a href="{h(src["contact"])}">Contact the publisher</a></p>']
+                  " · ".join(x for x in links if x) + "</p>"]
     parts += [f"<p>{h(e['summary'])}</p>", "<p><b>You'll learn to:</b></p><ul>"]
     parts += [f"<li>{h(x)}</li>" for x in e["learn"]] + ["</ul>", "<p><b>Chapters</b></p><p>"]
     parts += [f"{hms(s)} {h(t)}<br>" for s, t in e["chapters"]] + ["</p>", "<p><b>Takeaways</b></p><ul>"]
@@ -56,9 +66,12 @@ def notes_html(e, page):
     parts += [f"<li>{h(q)}</li>" for q, _ in e["questions"]] + ["</ol>", "<p><b>Links</b></p><ul>"]
     parts += [f'<li><a href="{page}">Episode page with full transcript and answers</a></li>']
     parts += [f'<li><a href="{h(u)}">{h(t)}</a></li>' for t, u in e["links"]] + ["</ul>"]
-    for src in sr["sources"]:
-        parts += [f"<p>{h(src['publisher'])}: {h(src.get('mail', ''))}. License: "
-                  f'<a href="{h(src["license_url"])}">{h(src["license"])}</a></p>']
+    for src in sources_of(e):
+        if src.get("license_url"):
+            parts += [f"<p>{h(src['publisher'])}: {h(src.get('mail', ''))}. License: "
+                      f'<a href="{h(src["license_url"])}">{h(src["license"])}</a></p>']
+        elif src.get("license"):
+            parts += [f"<p>{h(src['publisher'])}: {h(src['license'])}</p>"]
     parts += [f"<p>{h(sr['note'])}</p>", f"<p>{h(show['disclosure'])}</p>"]
     return "".join(parts)
 

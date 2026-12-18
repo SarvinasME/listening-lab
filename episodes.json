@@ -926,5 +926,1419 @@
    ]
   ],
   "seconds": 1272.502857
+ },
+ {
+  "id": "eftc-e01",
+  "series": "EFTC Primer",
+  "number": 1,
+  "type": "full",
+  "name": "Two Names, One Machine",
+  "published": "2026-12-17T20:38:00-05:00",
+  "summary": "Season premiere of a 12-episode starter series on the federal Education Freedom Tax Credit (also called the federal scholarship tax credit or ECCA). Nora and Theo lay out the machine (donor, scholarship granting organization, state, student), how the $1,700 credit works, how the 2025 bill shrank into the enacted law, and why the naming fight and the two '$26 billion' cost figures mean different things. Research current to Dec. 17, 2026.",
+  "learn": [
+   "Explain the four parts of the credit: donor, SGO, state, student",
+   "Tell a credit from a deduction",
+   "Compare the 2025 bill with the enacted law",
+   "Read the JCT and Treasury cost figures correctly"
+  ],
+  "takeaways": [
+   "$1,700 per taxpayer per year, dollar for dollar, nonrefundable, five-year carryforward, no cap or sunset.",
+   "Gifts count from Jan. 1, 2027.",
+   "Students benefit only in states that opt in.",
+   "Ask any cost figure: over what period, measuring what?"
+  ],
+  "questions": [
+   [
+    "What's the most a taxpayer can claim in a year?",
+    "$1,700 per taxpayer (statute)."
+   ],
+   [
+    "What's the difference between a credit and a deduction?",
+    "A credit comes straight off the tax you owe; a deduction lowers the income you're taxed on."
+   ],
+   [
+    "What has to happen before a state's students can get these scholarships?",
+    "The state must opt in: its governor or a designee under state law elects and certifies a list of SGOs."
+   ]
+  ],
+  "links": [
+   [
+    "JCT estimate JCX-35-25 (third-party copy)",
+    "https://americansfortaxfairness.org/wp-content/uploads/x-35-25.pdf"
+   ],
+   [
+    "Senate sponsors' 2025 bill text (Cassidy)",
+    "https://cassidy.senate.gov/wp-content/uploads/2025/01/ECCA.pdf"
+   ],
+   [
+    "ITEP, Shelter Skelter (critique of the bill)",
+    "https://itep.org/wp-content/uploads/How-the-Educational-Choice-for-Children-Act-Would-Use-Tax-Avoidance-to-Fuel-School-Privatization-ITEP-2025.pdf"
+   ],
+   [
+    "EdChoice School Choice Snapshot",
+    "https://www.edchoice.org/wp-content/uploads/2026/07/School-Choice-Snapshot-WEB.pdf"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Public Law 119-21, section 70411 (Internal Revenue Code section 25F)",
+    "author": "U.S. Congress",
+    "publisher": "U.S. Government Publishing Office",
+    "year": 2025,
+    "website": "https://www.govinfo.gov/",
+    "content": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf",
+    "content_label": "Free PDF (section 70411 at PDF pp. 145-148)",
+    "license": "Public domain (U.S. government work)."
+   },
+   {
+    "title": "R48724: The federal tax credit scholarship program",
+    "author": "Congressional Research Service",
+    "publisher": "Library of Congress",
+    "year": 2025,
+    "website": "https://www.congress.gov/",
+    "content": "https://www.congress.gov/crs_external_products/R/PDF/R48724/R48724.2.pdf",
+    "content_label": "Free PDF",
+    "license": "CRS reports may be reproduced in full."
+   },
+   {
+    "title": "Education Freedom Tax Credit fact sheet (October 2026)",
+    "author": "U.S. Department of the Treasury",
+    "publisher": "U.S. Treasury",
+    "year": 2026,
+    "website": "https://home.treasury.gov/",
+    "content": "https://home.treasury.gov/system/files/136/Treasury-ED%20EFTC%20FAQ.pdf",
+    "content_label": "Free PDF",
+    "license": "Public domain (U.S. government work)."
+   }
+  ],
+  "file": "EFTC_E01_Two_Names_One_Machine.mp3",
+  "bytes": 6512870,
+  "chapters": [
+   [
+    0,
+    "Cold open: four names, one law"
+   ],
+   [
+    93,
+    "The machine: donor, SGO, state, student"
+   ],
+   [
+    204,
+    "Where it came from"
+   ],
+   [
+    296,
+    "The naming fight and the cost numbers"
+   ],
+   [
+    479,
+    "Quick check and takeaway"
+   ]
+  ],
+  "seconds": 542.667755
+ },
+ {
+  "id": "eftc-e02",
+  "series": "EFTC Primer",
+  "number": 2,
+  "type": "full",
+  "name": "The Donor's $1,700",
+  "published": "2026-12-17T20:39:00-05:00",
+  "summary": "Theo and Jules follow the donor's money: who can claim the credit, what kind of gift counts, how to document it, the arithmetic for couples and state credits, and four traps (timing, the wrong kind of money, earmarking, and the substantial contributor rule). Much of this rests on Treasury's proposed rules, which taxpayers may rely on for 2027. Not tax advice.",
+  "learn": [
+   "List who can claim the credit and what gifts qualify",
+   "Work the state-credit ordering example",
+   "Spot the four common traps",
+   "Estimate how many donors a scholarship takes"
+  ],
+  "takeaways": [
+   "Cash only; no stock, crypto, donor-advised funds or pass-through gifts.",
+   "Designate the gift and keep the SGO's acknowledgment and donor number.",
+   "$3,400 for a couple only if each spouse gives (proposed reading).",
+   "About 30 full-credit donors fund ten $5,000 scholarships."
+  ],
+  "questions": [
+   [
+    "When is the first day a gift can earn the credit?",
+    "January 1, 2027."
+   ],
+   [
+    "Name two kinds of gifts that don't qualify.",
+    "Any two: stock, crypto, a donor-advised fund gift, a gift through a partnership or S corporation, or a gift earmarked for a particular student."
+   ],
+   [
+    "A donor gives $2,500 and gets a $500 state credit. What's the federal credit?",
+    "$1,700: the state credit comes off first, leaving $2,000, then the $1,700 cap applies."
+   ]
+  ],
+  "links": [
+   [
+    "Treasury EFTC fact sheet (Oct. 2026)",
+    "https://home.treasury.gov/system/files/136/Treasury-ED%20EFTC%20FAQ.pdf"
+   ],
+   [
+    "Teach Coalition FAQ v3.0",
+    "https://res.cloudinary.com/ouwp/images/v1785867757/Teachcoalition/main/Federal-Tax-Credit-Scholarship-Program-FAQ_v3.0-1/Federal-Tax-Credit-Scholarship-Program-FAQ_v3.0-1.pdf"
+   ],
+   [
+    "Agudath Israel family and donor brochure",
+    "https://agudah.org/wp-content/uploads/2026/11/FSTC-Brochure_no-bleed.pdf"
+   ],
+   [
+    "IRS Federal Scholarship Tax Credit page",
+    "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Proposed regulations REG-117199-25 (Federal Register, Oct. 2, 2026)",
+    "author": "Treasury and IRS",
+    "publisher": "Federal Register",
+    "year": 2026,
+    "website": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+    "content": "https://public-inspection.federalregister.gov/2026-20277.pdf",
+    "content_label": "Free PDF",
+    "license": "Public domain (U.S. government work)."
+   },
+   {
+    "title": "Federal Scholarship Tax Credit Q&A Guide (updated Dec. 3, 2026)",
+    "author": "Brownstein Hyatt Farber Schreck",
+    "publisher": "Brownstein Hyatt Farber Schreck",
+    "year": 2026,
+    "website": "https://www.bhfs.com/",
+    "content": "https://www.bhfs.com/wp-content/uploads/2026/12/Federal-Scholarship-Tax-Credit-QA-102026_FINAL_Updated12032026.pdf",
+    "content_label": "Free PDF",
+    "license": "Copyright the publisher; not legal advice. Paraphrased with credit."
+   },
+   {
+    "title": "Federal School Choice Is Here. Is the Field Ready?",
+    "author": "Michael Q. McShane",
+    "publisher": "Education Next",
+    "year": 2026,
+    "website": "https://www.educationnext.org/",
+    "content": "https://www.educationnext.org/wp-content/uploads/2026/10/ednext_26_4_feature_mcshane.pdf",
+    "content_label": "Free PDF",
+    "license": "Copyright the publisher. Paraphrased with credit."
+   }
+  ],
+  "file": "EFTC_E02_The_Donors_1700.mp3",
+  "bytes": 6224501,
+  "chapters": [
+   [
+    0,
+    "Cold open: the New Year's Eve check"
+   ],
+   [
+    63,
+    "Who can give, and what"
+   ],
+   [
+    177,
+    "The arithmetic"
+   ],
+   [
+    271,
+    "Four traps"
+   ],
+   [
+    352,
+    "The free money pitch"
+   ],
+   [
+    439,
+    "Quick check and takeaway"
+   ]
+  ],
+  "seconds": 518.635102
+ },
+ {
+  "id": "eftc-e03",
+  "series": "EFTC Primer",
+  "number": 3,
+  "type": "full",
+  "name": "Who Gets a Scholarship",
+  "published": "2026-12-17T20:40:00-05:00",
+  "summary": "Nora and Eli cover the student side: the two eligibility tests, Maine's 2027 income limits by area, what scholarships can pay for (including public school students' tutoring and after-school costs), how families apply, and why the proposed rule ties eligibility to where a student lives, which matters for Maine families near New Hampshire.",
+  "learn": [
+   "State the two eligibility tests",
+   "Find your area's income limit",
+   "List eligible expenses, including for public school students",
+   "Explain the residence rule and its exceptions"
+  ],
+  "takeaways": [
+   "Eligible to enroll in public school, and at or below 300% of area median income.",
+   "Maine family-of-four limits run about $216,300 (Piscataquis) to $417,300 (Portland area) for 2027.",
+   "Expenses follow the Coverdell list; separate Treasury expense guidance is still pending.",
+   "Residence, not school location, decides which state's scholarships a child can get (proposed)."
+  ],
+  "questions": [
+   [
+    "What are the two tests a child must pass?",
+    "Eligible to enroll in public school, and household income at or below 300% of area median gross income."
+   ],
+   [
+    "Name three kinds of expenses a scholarship can cover.",
+    "Any three: tuition, fees, books, supplies, tutoring, special needs services, some transportation, uniforms or technology."
+   ],
+   [
+    "Under the proposed rule, what decides which state's scholarships a child can get?",
+    "Where the student lives, not where the school is."
+   ]
+  ],
+  "links": [
+   [
+    "Third Way memo on public school benefits",
+    "https://www.thirdway.org/memo/ensuring-public-schools-benefit-from-the-federal-tax-credit-scholarship-program.pdf"
+   ],
+   [
+    "Disability rights coalition letter to Treasury (Nov. 6, 2026)",
+    "https://www.the74million.org/wp-content/uploads/2026/11/Treasury-FSTC-Guidance-Letter-on-Special-Education-1.pdf"
+   ],
+   [
+    "Treasury preview of forthcoming guidance (June 2026)",
+    "https://home.treasury.gov/system/files/136/Preview-of-Forthcoming-Guidance.pdf"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Revenue Procedure 2026-39 (2027 income limits by area)",
+    "author": "Internal Revenue Service",
+    "publisher": "IRS",
+    "year": 2026,
+    "website": "https://www.irs.gov/",
+    "content": "https://www.irs.gov/pub/irs-drop/rp-26-39.pdf",
+    "content_label": "Free PDF (Maine at PDF pp. 42-43)",
+    "license": "Public domain (U.S. government work)."
+   },
+   {
+    "title": "Proposed regulations REG-117199-25 (Federal Register, Oct. 2, 2026)",
+    "author": "Treasury and IRS",
+    "publisher": "Federal Register",
+    "year": 2026,
+    "website": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+    "content": "https://public-inspection.federalregister.gov/2026-20277.pdf",
+    "content_label": "Free PDF",
+    "license": "Public domain (U.S. government work)."
+   },
+   {
+    "title": "Primer: the path for public school students under the federal scholarship tax credit",
+    "author": "EducationCounsel",
+    "publisher": "Nelson Mullins",
+    "year": 2026,
+    "website": "https://www.nelsonmullins.com/",
+    "content": "https://www.nelsonmullins.com/storage/TxThFrvZEGlwyVteMbjj268yKnlj8JgqGMEMVR9G.pdf",
+    "content_label": "Free PDF",
+    "license": "Copyright the publisher. Paraphrased with credit."
+   }
+  ],
+  "file": "EFTC_E03_Who_Gets_a_Scholarship.mp3",
+  "bytes": 5744346,
+  "chapters": [
+   [
+    0,
+    "Cold open: two Maine families"
+   ],
+   [
+    53,
+    "Who qualifies"
+   ],
+   [
+    124,
+    "What scholarships pay for"
+   ],
+   [
+    208,
+    "How it works for families"
+   ],
+   [
+    274,
+    "Residence and the Maine border"
+   ],
+   [
+    372,
+    "Pressure test"
+   ],
+   [
+    405,
+    "Quick check and takeaway"
+   ]
+  ],
+  "seconds": 478.61551
+ },
+ {
+  "id": "eftc-e04",
+  "series": "EFTC Primer",
+  "number": 4,
+  "type": "full",
+  "name": "Inside an SGO",
+  "published": "2026-12-17T20:41:00-05:00",
+  "summary": "Jules and Eli go inside a scholarship granting organization: what it must be, the operating rules (separate account, ten students at more than one school, the 90% spending test, income verification, priorities, no insiders), the reporting calendar, the audit and its cost, and whether to build an SGO or partner with one. Based mostly on Treasury's proposed rules.",
+  "learn": [
+   "Describe what qualifies as an SGO",
+   "Recite the core operating rules",
+   "Lay out the annual reporting and audit calendar",
+   "Decide between building and partnering"
+  ],
+  "takeaways": [
+   "A 501(c)(3) public charity on a participating state's list, with a separate account.",
+   "At least 10 students, not all at one school; at least 90% of income to scholarships.",
+   "Independent audit above $500,000 in receipts; Treasury estimates $10,000-$30,000 a year.",
+   "States certify and review but can't add stricter SGO rules (proposed)."
+  ],
+  "questions": [
+   [
+    "What are the two student-count requirements?",
+    "At least ten students, and they can't all attend the same school."
+   ],
+   [
+    "What share of income must go to scholarships?",
+    "At least 90%, spent by the end of the following year."
+   ],
+   [
+    "Above what level of receipts is an independent audit required?",
+    "Above $500,000; at or below, a committee of unrelated people can do it."
+   ]
+  ],
+  "links": [
+   [
+    "FACTS readiness guide for SGOs",
+    "https://factsmgt.com/wp-content/uploads/FSTC_Rulemaking-Readiness-Guide.pdf"
+   ],
+   [
+    "Teach Coalition FAQ v3.0",
+    "https://res.cloudinary.com/ouwp/images/v1785867757/Teachcoalition/main/Federal-Tax-Credit-Scholarship-Program-FAQ_v3.0-1/Federal-Tax-Credit-Scholarship-Program-FAQ_v3.0-1.pdf"
+   ],
+   [
+    "CAPE comment letter (Dec. 22, 2025)",
+    "https://files.constantcontact.com/a6de28c6001/627f74a9-ad20-4bba-ac40-5182577d96ae.pdf"
+   ],
+   [
+    "ACE Scholarships EmpowerEd announcement",
+    "https://www.acescholarships.org/ace-news/press-release-industry-veteran-ace-scholarships-launches-scholarship-management-platform-to-support-education-freedom-tax-credit/"
+   ],
+   [
+    "Temporary regulations T.D. 10057",
+    "https://public-inspection.federalregister.gov/2026-20264.pdf"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Proposed regulations REG-117199-25 (Federal Register, Oct. 2, 2026)",
+    "author": "Treasury and IRS",
+    "publisher": "Federal Register",
+    "year": 2026,
+    "website": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+    "content": "https://public-inspection.federalregister.gov/2026-20277.pdf",
+    "content_label": "Free PDF",
+    "license": "Public domain (U.S. government work)."
+   },
+   {
+    "title": "Federal Scholarship Tax Credit Q&A Guide (updated Dec. 3, 2026)",
+    "author": "Brownstein Hyatt Farber Schreck",
+    "publisher": "Brownstein Hyatt Farber Schreck",
+    "year": 2026,
+    "website": "https://www.bhfs.com/",
+    "content": "https://www.bhfs.com/wp-content/uploads/2026/12/Federal-Scholarship-Tax-Credit-QA-102026_FINAL_Updated12032026.pdf",
+    "content_label": "Free PDF",
+    "license": "Copyright the publisher; not legal advice. Paraphrased with credit."
+   },
+   {
+    "title": "Ensuring Public Schools Benefit from the Federal Tax Credit Scholarship Program",
+    "author": "Michelle Dimino",
+    "publisher": "Third Way",
+    "year": 2026,
+    "website": "https://www.thirdway.org/",
+    "content": "https://www.thirdway.org/memo/ensuring-public-schools-benefit-from-the-federal-tax-credit-scholarship-program.pdf",
+    "content_label": "Free PDF",
+    "license": "Copyright the publisher. Paraphrased with credit."
+   }
+  ],
+  "file": "EFTC_E04_Inside_an_SGO.mp3",
+  "bytes": 6152187,
+  "chapters": [
+   [
+    0,
+    "Cold open: the kitchen-table SGO"
+   ],
+   [
+    58,
+    "What an SGO is"
+   ],
+   [
+    106,
+    "The operating rules"
+   ],
+   [
+    222,
+    "Calendar, audits and cost"
+   ],
+   [
+    273,
+    "Build or partner: a readiness list"
+   ],
+   [
+    386,
+    "Pressure test and compliance"
+   ],
+   [
+    447,
+    "Quick check and takeaway"
+   ]
+  ],
+  "seconds": 512.600816
+ },
+ {
+  "id": "eftc-e05",
+  "series": "EFTC Primer",
+  "number": 5,
+  "type": "full",
+  "name": "The Opt-In Switch",
+  "published": "2026-12-17T20:42:00-05:00",
+  "summary": "Nora and Theo explain how a state gets in: who makes the election, Treasury's two steps (Form 15714, then a certified SGO list), the 2027 and later-year deadlines, why a perfected election can't be revoked, the Virginia standoff, and what states can and can't control. Deadlines are from the rules as written; confirm with the IRS before acting.",
+  "learn": [
+   "Name who can make a state's election",
+   "Describe the two-step process and deadlines",
+   "Explain the Virginia standoff",
+   "Explain the limit on stricter state rules"
+  ],
+  "takeaways": [
+   "For 2027: Form 15714 by 11:59 p.m. Jan. 1, 2027; SGO list by Feb. 15, 2027.",
+   "Later years: election Jan. 2-Sept. 30 of the prior year; list Oct. 1-Jan. 1.",
+   "The list step works like a veto point (Virginia).",
+   "It's an annual decision; winning one year doesn't win the next."
+  ],
+  "questions": [
+   [
+    "Who makes the election for a state?",
+    "The governor, or an individual, agency or entity designated under state law."
+   ],
+   [
+    "What are the two steps of Treasury's process?",
+    "File the advance election on Form 15714, then perfect it with a certified list of SGOs."
+   ],
+   [
+    "What happened in Virginia?",
+    "Gov. Youngkin filed in January 2026; Gov. Spanberger said she won't submit the SGO list, which under Treasury's rules would leave no Virginia SGO qualified."
+   ]
+  ],
+  "links": [
+   [
+    "Form 15714",
+    "https://www.irs.gov/pub/irs-pdf/f15714.pdf"
+   ],
+   [
+    "Proposed regulations REG-117199-25",
+    "https://public-inspection.federalregister.gov/2026-20277.pdf"
+   ],
+   [
+    "Paperwork notice (43 minutes per state)",
+    "https://public-inspection.federalregister.gov/2025-23138.pdf"
+   ],
+   [
+    "NEPC, Governors Beware (Welner)",
+    "https://nepc.colorado.edu/sites/default/files/publications/PM%20Welner_1.pdf"
+   ],
+   [
+    "WILL federal tax credit scholarship report",
+    "https://will-law.org/wp-content/uploads/2025/08/Federal-Tax-Credit-Scholarship-Report-Final-8.12.25.pdf"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Public Law 119-21, section 70411 (Internal Revenue Code section 25F)",
+    "author": "U.S. Congress",
+    "publisher": "U.S. Government Publishing Office",
+    "year": 2025,
+    "website": "https://www.govinfo.gov/",
+    "content": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf",
+    "content_label": "Free PDF (section 70411 at PDF pp. 145-148)",
+    "license": "Public domain (U.S. government work)."
+   },
+   {
+    "title": "Revenue Procedure 2026-6 and Form 15714 (state election)",
+    "author": "Internal Revenue Service",
+    "publisher": "IRS",
+    "year": 2025,
+    "website": "https://www.irs.gov/",
+    "content": "https://www.irs.gov/pub/irs-drop/rp-26-06.pdf",
+    "content_label": "Free PDF",
+    "license": "Public domain (U.S. government work)."
+   },
+   {
+    "title": "Temporary regulations T.D. 10057 (Federal Register, Oct. 2, 2026)",
+    "author": "Treasury and IRS",
+    "publisher": "Federal Register",
+    "year": 2026,
+    "website": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+    "content": "https://public-inspection.federalregister.gov/2026-20264.pdf",
+    "content_label": "Free PDF",
+    "license": "Public domain (U.S. government work)."
+   }
+  ],
+  "file": "EFTC_E05_The_Opt-In_Switch.mp3",
+  "bytes": 5125266,
+  "chapters": [
+   [
+    0,
+    "Cold open: forty-three minutes"
+   ],
+   [
+    43,
+    "What the statute requires"
+   ],
+   [
+    69,
+    "Two steps and the deadlines"
+   ],
+   [
+    159,
+    "Virginia and the veto point"
+   ],
+   [
+    217,
+    "What states can and can't control"
+   ],
+   [
+    291,
+    "Maine's handoff"
+   ],
+   [
+    354,
+    "Quick check and takeaway"
+   ]
+  ],
+  "seconds": 427.023673
+ },
+ {
+  "id": "eftc-e06",
+  "series": "EFTC Primer",
+  "number": 6,
+  "type": "full",
+  "name": "The Map Keeps Moving",
+  "published": "2026-12-17T20:43:00-05:00",
+  "summary": "Jules and Theo map the opt-in landscape as of Dec. 17, 2026: the official IRS count (32 states as of Dec. 8, including Virginia), the newest arrivals (New York, New Mexico, D.C., Pennsylvania; Connecticut unconfirmed), who declined and why, the party-line pattern and its exceptions, the undecided states including Maine, and why trackers disagree. Status changes weekly; check the IRS list for updates.",
+  "learn": [
+   "Cite the official count with its date",
+   "Name the newest states and their reasons",
+   "Explain the party pattern and its exceptions",
+   "Explain why trackers disagree"
+  ],
+  "takeaways": [
+   "32 states on the IRS list as of Dec. 8, 2026, including Virginia.",
+   "Fall 2026 opt-ins came from Democratic executives.",
+   "Vermont's Phil Scott is the Republican exception.",
+   "Always date your count and separate filings from announcements."
+  ],
+  "questions": [
+   [
+    "How many states were on the IRS list as of Dec. 8, 2026?",
+    "32, including Virginia."
+   ],
+   [
+    "Name two Democratic governors who opted in during the fall.",
+    "Any two of Hochul (NY), Lujan Grisham (NM), Shapiro (PA), or Mayor Bowser (D.C.); Polis (CO) opted in earlier."
+   ],
+   [
+    "Which Republican governor has not opted in, and why?",
+    "Vermont's Phil Scott, after Vermont passed a law (H.933) limiting what scholarships can pay for."
+   ]
+  ],
+  "links": [
+   [
+    "DFER opt-in tracker",
+    "https://dfer.org/fstc/opt-in-tracker/"
+   ],
+   [
+    "FutureEd one-pager",
+    "https://ewa.org/wp-content/uploads/2026/06/FutureEds-Federal-Tax-Credit-one-pager.pdf"
+   ],
+   [
+    "Ballotpedia News on Virginia",
+    "https://news.ballotpedia.org/2026/11/18/virginia-governor-says-state-wont-participate-in-federal-scholarship-tax-credit-treasury-says-it-must/"
+   ],
+   [
+    "Pennsylvania governor's announcement",
+    "https://www.pa.gov/governor/newsroom/2026-press-releases/shapiro-admin--announces-pa-participation-in-fed--scholarship-ta"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Federal Scholarship Tax Credit: participating states",
+    "author": "Internal Revenue Service",
+    "publisher": "IRS",
+    "year": 2026,
+    "website": "https://www.irs.gov/",
+    "content": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "content_label": "Official list (web page)",
+    "license": "Public domain (U.S. government work)."
+   },
+   {
+    "title": "The ABCs of School Choice, 2027 edition",
+    "author": "EdChoice",
+    "publisher": "EdChoice",
+    "year": 2026,
+    "website": "https://www.edchoice.org/",
+    "content": "https://www.edchoice.org/wp-content/uploads/2026/12/ABCs-December-14.pdf",
+    "content_label": "Free PDF",
+    "license": "Copyright EdChoice. Paraphrased with credit."
+   }
+  ],
+  "file": "EFTC_E06_The_Map_Keeps_Moving.mp3",
+  "bytes": 5718892,
+  "chapters": [
+   [
+    0,
+    "Cold open: the counting problem"
+   ],
+   [
+    57,
+    "The official count"
+   ],
+   [
+    123,
+    "The newest states"
+   ],
+   [
+    222,
+    "Who said no, and the party line"
+   ],
+   [
+    318,
+    "Why trackers disagree"
+   ],
+   [
+    405,
+    "Quick check and takeaway"
+   ]
+  ],
+  "seconds": 476.499592
+ },
+ {
+  "id": "eftc-e07",
+  "series": "EFTC Primer",
+  "number": 7,
+  "type": "full",
+  "name": "Old Programs, New Lessons",
+  "published": "2026-12-17T20:44:00-05:00",
+  "summary": "Nora and Eli read the record of states that have run tax credit scholarships for years: the national landscape, Arizona's regulator data (income mix, single-school organizations, the 90% rule), Florida's audits and administrative fees, Georgia's unobservable 'switcher' question, and what SGO operators and advocates should take from them.",
+  "learn": [
+   "Describe the size of state tax credit scholarship programs",
+   "Summarize Arizona's income and single-school findings",
+   "Summarize Florida's audit findings without overstating them",
+   "Explain why the switcher question matters less for a state's federal opt-in"
+  ],
+  "takeaways": [
+   "Arizona is the closest model because its program runs on individual gifts.",
+   "Federal rules (income cap, 10 students at more than one school, audits) answer Arizona's weak spots.",
+   "Florida's findings were administrative control failures, not fraud.",
+   "The federal credit's cost falls on the federal Treasury, not Maine's budget."
+  ],
+  "questions": [
+   [
+    "Why is Arizona the closest model for the federal credit?",
+    "Its program runs largely on individual gifts, and the federal credit is individuals only."
+   ],
+   [
+    "Name one finding from Florida's Auditor General.",
+    "Any one: late payments; interest not credited to student accounts as required; special-needs accounts funded past their cap; an incomplete cross-check against public school enrollment."
+   ],
+   [
+    "What number did Georgia's evaluators say can't be observed?",
+    "The share of scholarship students who would otherwise have attended public school."
+   ]
+  ],
+  "links": [
+   [
+    "Step Up For Students financial report FY2025",
+    "https://www.flauditor.gov/pages/nonprofit_forprofit%20rpts/2025%20step%20up%20for%20students.pdf"
+   ],
+   [
+    "Florida Auditor General Report 2026-046",
+    "https://flauditor.gov/pages/pdf_files/2026-046.pdf"
+   ],
+   [
+    "Georgia DOR QEE credit report CY2024",
+    "https://dor.georgia.gov/document/document/2024-calendar-year-qualified-education-expense-credit-report/download"
+   ],
+   [
+    "Georgia auditors' QEE summary",
+    "https://www.audits2.ga.gov/wp-content/uploads/2025/11/Qualified-Education-Expense-Credit.pdf"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "The ABCs of School Choice, 2027 edition",
+    "author": "EdChoice",
+    "publisher": "EdChoice",
+    "year": 2026,
+    "website": "https://www.edchoice.org/",
+    "content": "https://www.edchoice.org/wp-content/uploads/2026/12/ABCs-December-14.pdf",
+    "content_label": "Free PDF",
+    "license": "Copyright EdChoice. Paraphrased with credit."
+   },
+   {
+    "title": "Private school tuition organization credit report, FY2025",
+    "author": "Arizona Department of Revenue",
+    "publisher": "Arizona Department of Revenue",
+    "year": 2026,
+    "website": "https://azdor.gov/",
+    "content": "https://azdor.gov/sites/default/files/document/REPORTS_CREDITS_2026_fy2025-private-school-tuition-org-credit-report.pdf",
+    "content_label": "Free PDF",
+    "license": "Public record."
+   },
+   {
+    "title": "Report 2025-185: Step Up For Students operational audit",
+    "author": "Florida Auditor General",
+    "publisher": "State of Florida",
+    "year": 2025,
+    "website": "https://flauditor.gov/",
+    "content": "https://flauditor.gov/pages/pdf_files/2025-185.pdf",
+    "content_label": "Free PDF",
+    "license": "Public record."
+   }
+  ],
+  "file": "EFTC_E07_Old_Programs_New_Lessons.mp3",
+  "bytes": 5223037,
+  "chapters": [
+   [
+    0,
+    "Cold open: three percent"
+   ],
+   [
+    54,
+    "The state-level landscape"
+   ],
+   [
+    98,
+    "Arizona"
+   ],
+   [
+    168,
+    "Florida"
+   ],
+   [
+    233,
+    "Georgia and the switcher question"
+   ],
+   [
+    312,
+    "Operator and advocate lessons"
+   ],
+   [
+    365,
+    "Quick check and takeaway"
+   ]
+  ],
+  "seconds": 435.173878
+ },
+ {
+  "id": "eftc-e08",
+  "series": "EFTC Primer",
+  "number": 8,
+  "type": "full",
+  "name": "Pressure Test",
+  "published": "2026-12-17T20:45:00-05:00",
+  "summary": "The fairness episode. Jules and Eli weigh the evidence specific to tax credit scholarships (mostly Florida, none randomized), how each side counts studies, which critiques no longer apply to the enacted law, which still do (open-ended cost, distribution, accountability, federalism), supporters' answers, and what an advocate should concede and answer at a hearing.",
+  "learn": [
+   "Summarize the best evidence and its limits",
+   "Explain how the '83% positive' figure is counted",
+   "Separate dated critiques from current ones",
+   "Prepare honest concessions and answers"
+  ],
+  "takeaways": [
+   "The rigorous evidence is thin, Florida-based and not randomized.",
+   "The stock-gift 'tax shelter' critique targeted the bill, not the law.",
+   "Cost, distribution, accountability and federalism critiques still apply.",
+   "Concede the thin evidence; answer with design; date and define every number."
+  ],
+  "questions": [
+   [
+    "What's the best-known outcome finding for Florida's program?",
+    "Urban Institute: college enrollment about 6-10 points higher and bachelor's degrees about 1-2 points higher, without a randomized design."
+   ],
+   [
+    "Why not cite '83% positive' for this program?",
+    "It covers all kinds of choice programs, counts any positive subgroup, and EdChoice says it's not a meta-analysis."
+   ],
+   [
+    "Name two critiques that still apply to the enacted law.",
+    "Any two: open-ended cost, distribution toward wealthier areas, thin accountability, or the federalism objection."
+   ]
+  ],
+  "links": [
+   [
+    "Figlio, Hart and Karbownik working paper (cite the AEJ published version)",
+    "https://www.ipr.northwestern.edu/documents/working-papers/2020/wp-20-05.pdf"
+   ],
+   [
+    "Brookings: who is likely to benefit (2026)",
+    "https://www.brookings.edu/articles/who-is-likely-to-benefit-from-the-federal-scholarship-tax-credit/"
+   ],
+   [
+    "ITEP, Shelter Skelter",
+    "https://itep.org/wp-content/uploads/How-the-Educational-Choice-for-Children-Act-Would-Use-Tax-Avoidance-to-Fuel-School-Privatization-ITEP-2025.pdf"
+   ],
+   [
+    "Institute for Justice, 12 Myths and Realities",
+    "https://ij.org/wp-content/uploads/2021/02/12-Myths-and-Realities-About-Educational-Choice_Feb-22-2021.pdf"
+   ],
+   [
+    "Cato: four reasons school choice is good, federal is bad",
+    "https://www.cato.org/blog/four-reasons-school-choice-good-federal-bad"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "The Effects of the Florida Tax Credit Scholarship Program on College Enrollment and Graduation",
+    "author": "Matthew M. Chingos and Daniel Kuehn",
+    "publisher": "Urban Institute",
+    "year": 2019,
+    "website": "https://www.urban.org/",
+    "content": "https://www.urban.org/sites/default/files/publication/99728/the_effects_of_the_florida_tax_credit_scholarship_program_on_college_enrollment_and_graduation_2.pdf",
+    "content_label": "Free PDF",
+    "license": "Reproduction permitted with attribution (per the publisher)."
+   },
+   {
+    "title": "The 123s of School Choice, 2026 edition",
+    "author": "EdChoice",
+    "publisher": "EdChoice",
+    "year": 2026,
+    "website": "https://www.edchoice.org/",
+    "content": "https://www.edchoice.org/wp-content/uploads/2026/06/123s-2026.pdf",
+    "content_label": "Free PDF",
+    "license": "Copyright EdChoice. Paraphrased with credit."
+   },
+   {
+    "title": "The Federal Privatization of K-12 Education (minority staff report)",
+    "author": "Senate HELP Committee minority staff",
+    "publisher": "U.S. Senate",
+    "year": 2026,
+    "website": "https://www.help.senate.gov/",
+    "content": "https://www.sanders.senate.gov/wp-content/uploads/01.26.26-Federal-Privatization-of-K12-Education-Report_final.pdf",
+    "content_label": "Free PDF",
+    "license": "Congressional staff document (partisan)."
+   }
+  ],
+  "file": "EFTC_E08_Pressure_Test.mp3",
+  "bytes": 5906361,
+  "chapters": [
+   [
+    0,
+    "Cold open: two Georgia studies"
+   ],
+   [
+    56,
+    "What the evidence shows"
+   ],
+   [
+    180,
+    "Critiques that still stand"
+   ],
+   [
+    308,
+    "Supporters' answers"
+   ],
+   [
+    337,
+    "What to concede and what to answer"
+   ],
+   [
+    414,
+    "Quick check and takeaway"
+   ]
+  ],
+  "seconds": 492.120816
+ },
+ {
+  "id": "eftc-e09",
+  "series": "EFTC Primer",
+  "number": 9,
+  "type": "full",
+  "name": "Courts, Constitutions and Public Money",
+  "published": "2026-12-17T20:46:00-05:00",
+  "summary": "Nora and Theo trace Maine's place in school choice law: town tuitioning since 1873, Carson v. Makin (2022), the 2021 Maine Human Rights Act amendments and the First Circuit's July 2026 ruling, the two petitions now at the Supreme Court, the 'public money' question for tax credit scholarships, and federalism objections from both left and right. Legal background, not legal advice.",
+  "learn": [
+   "Summarize Carson v. Makin",
+   "Explain the 2021 Human Rights Act amendments and current litigation",
+   "Explain the private-funds argument and its limits",
+   "Describe federalism objections from both sides"
+  ],
+  "takeaways": [
+   "Carson barred Maine from excluding religious schools from tuitioning because they're religious.",
+   "Two petitions (Nos. 26-680 and 26-693) are pending; Maine's responses are due Dec. 28 and 31.",
+   "No Maine authority has said whether federal credit scholarships count as public funding under the Human Rights Act.",
+   "Watch the Supreme Court docket after New Year's."
+  ],
+  "questions": [
+   [
+    "What did the Supreme Court decide in Carson v. Makin?",
+    "Maine couldn't exclude religious schools from its tuitioning program because they're religious."
+   ],
+   [
+    "What did Maine change in its Human Rights Act in 2021?",
+    "Religious schools accepting public funding lost their exemption from the sexual orientation and gender identity provisions, and rules on religious discrimination and expression were added."
+   ],
+   [
+    "What's the open Maine question about the federal credit?",
+    "Whether federal tax credit scholarships count as public funding under the Human Rights Act; no Maine authority has said."
+   ]
+  ],
+  "links": [
+   [
+    "Crosspoint cert petition, No. 26-680",
+    "https://www.supremecourt.gov/docket/docketfiles/html/public/26-680.html"
+   ],
+   [
+    "St. Dominic cert petition, No. 26-693",
+    "https://www.supremecourt.gov/docket/docketfiles/html/public/26-693.html"
+   ],
+   [
+    "Heritage Backgrounder 3395 (2019)",
+    "https://www.heritage.org/sites/default/files/2019-03/BG3395.pdf"
+   ],
+   [
+    "NEPC, Governors Beware",
+    "https://nepc.colorado.edu/sites/default/files/publications/PM%20Welner_1.pdf"
+   ],
+   [
+    "IJ, School Choice and State Constitutions (2016)",
+    "https://ij.org/wp-content/uploads/2016/09/50-state-SC-report-2016-web.pdf"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Carson v. Makin, 596 U.S. (2022)",
+    "author": "Supreme Court of the United States",
+    "publisher": "Supreme Court",
+    "year": 2022,
+    "website": "https://www.supremecourt.gov/",
+    "content": "https://www.supremecourt.gov/opinions/21pdf/20-1088_dbfi.pdf",
+    "content_label": "Free PDF",
+    "license": "Public domain."
+   },
+   {
+    "title": "St. Dominic Academy v. Makin (1st Cir. July 2, 2026)",
+    "author": "U.S. Court of Appeals for the First Circuit",
+    "publisher": "First Circuit",
+    "year": 2026,
+    "website": "https://www.ca1.uscourts.gov/",
+    "content": "https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/24-1739P-01A.pdf",
+    "content_label": "Free PDF",
+    "license": "Public domain."
+   },
+   {
+    "title": "12 Myths and Realities About Educational Choice",
+    "author": "Institute for Justice",
+    "publisher": "Institute for Justice",
+    "year": 2021,
+    "website": "https://ij.org/",
+    "content": "https://ij.org/wp-content/uploads/2021/02/12-Myths-and-Realities-About-Educational-Choice_Feb-22-2021.pdf",
+    "content_label": "Free PDF",
+    "license": "Copyright IJ. Paraphrased with credit."
+   }
+  ],
+  "file": "EFTC_E09_Courts_Constitutions_and_Public_Money.mp3",
+  "bytes": 5066970,
+  "chapters": [
+   [
+    0,
+    "Cold open: 1873 to the Supreme Court"
+   ],
+   [
+    53,
+    "Town tuitioning and Carson v. Makin"
+   ],
+   [
+    102,
+    "The Human Rights Act cases"
+   ],
+   [
+    176,
+    "Is it public money?"
+   ],
+   [
+    263,
+    "Federalism from both sides"
+   ],
+   [
+    322,
+    "What advocates should do"
+   ],
+   [
+    353,
+    "Quick check and takeaway"
+   ]
+  ],
+  "seconds": 422.164898
+ },
+ {
+  "id": "eftc-e10",
+  "series": "EFTC Primer",
+  "number": 10,
+  "type": "full",
+  "name": "Maine, Right Now",
+  "published": "2026-12-17T20:47:00-05:00",
+  "summary": "Eli and Jules give Maine's status as of Dec. 17, 2026: not on the IRS list, no public decision from Gov. Mills before the Jan. 1 deadline, Gov.-elect Pingree sworn in Jan. 6, two dead legislative attempts, what Maine donors and parents can and can't do, open state-tax questions, and who says what, from the Maine Policy Institute and DFER to the school management association and teachers' unions. Confirm deadlines with Maine Revenue Services or the governor's office.",
+  "learn": [
+   "State Maine's status with a date",
+   "Explain who decides for 2027 and 2028",
+   "Tell LD 1853 apart from the federal credit",
+   "List what Mainers can do now"
+  ],
+  "takeaways": [
+   "Maine isn't on the IRS list (Dec. 8, 2026); no public decision from Gov. Mills.",
+   "2027 is Mills's call; 2028 would be Pingree's.",
+   "Mainers can give to SGOs in participating states; Maine students generally can't receive scholarships without an opt-in.",
+   "Label advocacy estimates and the DFER primary-voter poll as such."
+  ],
+  "questions": [
+   [
+    "When is the deadline for Maine's 2027 election?",
+    "11:59 p.m. on Jan. 1, 2027, under Treasury's rules, with the SGO list due Feb. 15."
+   ],
+   [
+    "How do LD 1853 and the federal credit differ for Maine's budget?",
+    "LD 1853 would have cost Maine's General Fund; the federal credit's cost falls on the federal Treasury."
+   ],
+   [
+    "Can a Mainer claim the credit if Maine doesn't opt in?",
+    "Yes, by giving to an SGO listed by a participating state, but Maine students generally can't receive the scholarships."
+   ]
+  ],
+  "links": [
+   [
+    "Maine Policy Institute on opting in",
+    "https://mainepolicy.org/?p=32115"
+   ],
+   [
+    "Lead Maine (advocacy)",
+    "https://leadmaine.com/opinion/eftc/"
+   ],
+   [
+    "MSMA testimony on LD 1853",
+    "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=195635"
+   ],
+   [
+    "Rev. Proc. 2026-39 (Maine limits at PDF pp. 42-43)",
+    "https://www.irs.gov/pub/irs-drop/rp-26-39.pdf"
+   ],
+   [
+    "Maine Wire on the Legislative Council vote",
+    "https://www.themainewire.com/2025/11/mills-and-democrat-leaders-shut-down-tax-relief-safety-reforms-and-scholarships-in-party-line-power-play/"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Federal Scholarship Tax Credit: participating states",
+    "author": "Internal Revenue Service",
+    "publisher": "IRS",
+    "year": 2026,
+    "website": "https://www.irs.gov/",
+    "content": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "content_label": "Official list (web page)",
+    "license": "Public domain (U.S. government work)."
+   },
+   {
+    "title": "Governors Program: Maine (memo)",
+    "author": "Democrats for Education Reform",
+    "publisher": "DFER",
+    "year": 2026,
+    "website": "https://dfer.org/",
+    "content": "https://dfer.org/wp-content/uploads/2026/03/Memo-Governors-Program-Maine.pdf",
+    "content_label": "Free PDF",
+    "license": "Copyright DFER. Paraphrased with credit."
+   },
+   {
+    "title": "LD 1853 fiscal note (132nd Legislature)",
+    "author": "Maine Office of Fiscal and Program Review",
+    "publisher": "Maine Legislature",
+    "year": 2025,
+    "website": "https://legislature.maine.gov/",
+    "content": "https://legislature.maine.gov/legis/bills/bills_132nd/fiscalpdfs/FN185302.pdf",
+    "content_label": "Free PDF",
+    "license": "Public record."
+   }
+  ],
+  "file": "EFTC_E10_Maine_Right_Now.mp3",
+  "bytes": 6127708,
+  "chapters": [
+   [
+    0,
+    "Cold open: the date stamp"
+   ],
+   [
+    71,
+    "Status and who decides"
+   ],
+   [
+    140,
+    "The Legislature"
+   ],
+   [
+    196,
+    "What Mainers can do now"
+   ],
+   [
+    278,
+    "Who says what"
+   ],
+   [
+    382,
+    "Three actions this month"
+   ],
+   [
+    429,
+    "Quick check and takeaway"
+   ]
+  ],
+  "seconds": 510.563265
+ },
+ {
+  "id": "eftc-e11",
+  "series": "EFTC Primer",
+  "number": 11,
+  "type": "full",
+  "name": "Winning in Maine, Part 1: The Decision-Maker Track",
+  "published": "2026-12-17T20:48:00-05:00",
+  "summary": "Nora and Eli apply campaign training to one question: how to earn a single signature, this cycle or the next. Tools: 50CAN's authority mapping, negotiation (start with no, BATNA, the three-sided box) and meeting advice; Blackwell's Laws of the Public Policy Process; Problems into Policies; Ron Nehring's Core to Crowd; Leadership Institute coalition tips; and an Effective Activist planning worksheet. All Maine applications are the hosts' own and hypothetical. Check lobbying rules with the Maine Ethics Commission.",
+  "learn": [
+   "Map the decision-maker and the people who would do the work",
+   "Turn the issue into a one-sentence ask and a recruitment question",
+   "Plan a negotiation when concessions are limited",
+   "Tailor the case for core and crowd audiences"
+  ],
+  "takeaways": [
+   "Make yes easy: hand over a turnkey package.",
+   "Know the opposing frame before you walk in.",
+   "Concessions must be voluntary (transparency, need, outreach) because states can't add stricter SGO rules.",
+   "Set one to three measurable goals and check back after Jan. 1 and Feb. 15."
+  ],
+  "questions": [
+   [
+    "What are the four steps of Problems into Policies?",
+    "Identify; condense into one local sentence; reframe as a one-sentence solution starting with a verb; convert into a recruitment question."
+   ],
+   [
+    "Why are the usual concessions mostly unavailable?",
+    "Treasury's rules bar states from adding stricter SGO requirements, so concessions must be voluntary, like transparency and outreach."
+   ],
+   [
+    "What does the core audience need, versus the crowd?",
+    "The core needs evidence and mechanics; the crowd needs stories, social proof and trust."
+   ]
+  ],
+  "links": [
+   [
+    "Leadership Institute",
+    "https://www.leadershipinstitute.org/"
+   ],
+   [
+    "DFER Maine memo",
+    "https://dfer.org/wp-content/uploads/2026/03/Memo-Governors-Program-Maine.pdf"
+   ],
+   [
+    "Sponsors' draft letter to governors (2025)",
+    "https://www.cassidy.senate.gov/wp-content/uploads/2025/10/DRAFT-ECCA-Letter-to-Governors.pdf"
+   ],
+   [
+    "AFPI policy roadmap for states",
+    "https://www.americafirstpolicy.com/issues/federal-education-tax-credit-policy-roadmap-for-states"
+   ],
+   [
+    "Maine Ethics Commission",
+    "https://www.maine.gov/ethics"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "The 50CAN Guide to Building Advocacy Campaigns",
+    "author": "Marc Porter Magee, Ph.D.",
+    "publisher": "50CAN, Inc.",
+    "year": 2017,
+    "website": "https://50can.org/",
+    "page": "https://50can.org/publication/50can-guidebook/",
+    "content": "https://50can.org/wp-content/uploads/2023/09/Guidebook_PDF_download-1.pdf",
+    "content_label": "Free PDF",
+    "contact": "https://50can.org/contact-us/",
+    "mail": "50CAN, 1380 Monroe St NW, #413, Washington, DC 20010",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+   },
+   {
+    "title": "The 50CAN Guide to Political Advocacy",
+    "author": "Jonathan Nikkila",
+    "publisher": "50CAN, Inc.",
+    "year": 2019,
+    "website": "https://50can.org/",
+    "page": "https://50can.org/publication/the-50can-guide-to-political-advocacy/",
+    "content": "https://50can.org/wp-content/uploads/2023/11/50CAN_PoliticalGuidebook-Web.pdf",
+    "content_label": "Free PDF",
+    "contact": "https://50can.org/contact-us/",
+    "mail": "50CAN, 1380 Monroe St NW, #413, Washington, DC 20010",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+   },
+   {
+    "title": "Leadership Institute training materials (Blackwell's Laws of the Public Policy Process; Activist's Guide to Personal Solicitation Fundraising; Volunteer Army Builder; Building Campaign Coalitions; Core to Crowd by Ron Nehring; Donor Life Cycle)",
+    "author": "Leadership Institute faculty",
+    "publisher": "Leadership Institute",
+    "year": 2024,
+    "website": "https://www.leadershipinstitute.org/",
+    "license": "Copyright the Leadership Institute. Methods summarized with credit; not reproduced."
+   }
+  ],
+  "file": "EFTC_E11_Winning_in_Maine_Part_1.mp3",
+  "bytes": 6224339,
+  "chapters": [
+   [
+    0,
+    "Cold open: thirty-six hours"
+   ],
+   [
+    78,
+    "Goal, then authority"
+   ],
+   [
+    128,
+    "Problems into Policies"
+   ],
+   [
+    180,
+    "Negotiation: start with no, BATNA, the box"
+   ],
+   [
+    277,
+    "Core to crowd"
+   ],
+   [
+    327,
+    "Coalitions"
+   ],
+   [
+    363,
+    "The meeting and the plan"
+   ],
+   [
+    452,
+    "Quick check and takeaway"
+   ]
+  ],
+  "seconds": 518.60898
+ },
+ {
+  "id": "eftc-e12",
+  "series": "EFTC Primer",
+  "number": 12,
+  "type": "full",
+  "name": "Winning in Maine, Part 2: The Movement Track",
+  "published": "2026-12-17T20:49:00-05:00",
+  "summary": "Season finale. Theo and Jules apply organizing, fundraising, media and social training to building visible demand in Maine: the Volunteer Army Builder's Fatal Four Step, relational organizing and the commitment rule, conditional donor pledges, Blackwell's silent ask and the donor life cycle, TC Public Relations' reporter and interview methods, Campaign Trend's social media worksheet, a weekly scorecard, and compliance basics. All Maine applications are hypothetical; check charitable solicitation and data rules first.",
+  "learn": [
+   "Run the Fatal Four Step",
+   "Use conditional pledges as evidence of demand",
+   "Make a donor ask and steward the donor",
+   "Pitch and handle an interview"
+  ],
+  "takeaways": [
+   "Awareness without action leads to apathy: ask specific people for specific actions.",
+   "About 300 pledges represent about 100 scholarships at $5,000.",
+   "State your message first, bridge back to it, end with a call to action.",
+   "Keep SGO charity money separate from advocacy money."
+  ],
+  "questions": [
+   [
+    "What are the four steps of the Fatal Four Step?",
+    "Get a response, get them on the phone, get a verbal yes, then get them to take action."
+   ],
+   [
+    "Why are conditional pledges useful before Maine opts in?",
+    "A Maine donor's credit can only fund other states' students until Maine opts in, so pledges show the decision-maker the demand that's waiting."
+   ],
+   [
+    "What's the bridge phrase from the interview tip sheet?",
+    "That's not the real issue; the real issue is..."
+   ]
+  ],
+  "links": [
+   [
+    "Leadership Institute",
+    "https://www.leadershipinstitute.org/"
+   ],
+   [
+    "TC Public Relations",
+    "https://tcpr.net/"
+   ],
+   [
+    "Campaign Trend",
+    "https://campaigntrend.com/"
+   ],
+   [
+    "Education Next (McShane) donor math",
+    "https://www.educationnext.org/wp-content/uploads/2026/10/ednext_26_4_feature_mcshane.pdf"
+   ],
+   [
+    "The 50CAN Guide to Political Advocacy",
+    "https://50can.org/wp-content/uploads/2023/11/50CAN_PoliticalGuidebook-Web.pdf"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Leadership Institute training materials (Blackwell's Laws of the Public Policy Process; Activist's Guide to Personal Solicitation Fundraising; Volunteer Army Builder; Building Campaign Coalitions; Core to Crowd by Ron Nehring; Donor Life Cycle)",
+    "author": "Leadership Institute faculty",
+    "publisher": "Leadership Institute",
+    "year": 2024,
+    "website": "https://www.leadershipinstitute.org/",
+    "license": "Copyright the Leadership Institute. Methods summarized with credit; not reproduced."
+   },
+   {
+    "title": "Public Relations and Earned Media workshop; Mastering the Media Interview tip sheet",
+    "author": "Tom Ciesielka",
+    "publisher": "TC Public Relations",
+    "year": 2024,
+    "website": "https://tcpr.net/",
+    "license": "Copyright TCPR. Methods summarized with credit; not reproduced."
+   },
+   {
+    "title": "Stop Posting, Start Campaigning: A Social Media Workbook (2026 edition)",
+    "author": "Campaign Trend",
+    "publisher": "Campaign Trend",
+    "year": 2026,
+    "website": "https://campaigntrend.com/",
+    "license": "Copyright Campaign Trend. Methods summarized with credit; not reproduced."
+   }
+  ],
+  "file": "EFTC_E12_Winning_in_Maine_Part_2.mp3",
+  "bytes": 5762557,
+  "chapters": [
+   [
+    0,
+    "Cold open: the silent ask"
+   ],
+   [
+    69,
+    "Volunteers and relational organizing"
+   ],
+   [
+    142,
+    "Donors and pledges"
+   ],
+   [
+    245,
+    "Earned media and interviews"
+   ],
+   [
+    310,
+    "Social media"
+   ],
+   [
+    343,
+    "Scorecard, expectations and compliance"
+   ],
+   [
+    404,
+    "Quick check and season takeaway"
+   ]
+  ],
+  "seconds": 480.130612
  }
 ]

@@ -42,5 +42,23 @@
    }
   ],
   "note": "Not affiliated with or endorsed by 50CAN. Program descriptions and resources in the 2017 book are historical; this adaptation is shared under the same license."
+ },
+ "EFTC Primer": {
+  "season": 3,
+  "total": 12,
+  "shareable": true,
+  "sources": [
+   {
+    "title": "Education Freedom Tax Credit fact sheet (October 2026)",
+    "author": "U.S. Department of the Treasury",
+    "publisher": "U.S. Treasury",
+    "year": 2026,
+    "website": "https://home.treasury.gov/",
+    "content": "https://home.treasury.gov/system/files/136/Treasury-ED%20EFTC%20FAQ.pdf",
+    "content_label": "Free PDF",
+    "license": "Public domain (U.S. government work)."
+   }
+  ],
+  "note": "Original commentary and analysis drawing on many sources, each credited above and linked; no source is reproduced. Not affiliated with or endorsed by any organization cited. Status details are current to Dec. 17, 2026 and change often. Confirm deadlines and legal questions with the IRS, Maine Revenue Services, the governor's office or counsel. Not legal or tax advice. Maine campaign examples are hypothetical."
  }
 }
